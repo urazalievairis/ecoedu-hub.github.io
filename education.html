@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. Образовательная и воспитательная деятельность — ECOEDU HUB</title>
+  <meta name="description"
+    content="ECOEDU HUB — единая цифровая образовательная платформа экологических знаний, инноваций и инициатив для нового поколения." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-page-title="page.title.education">
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="ECOEDU HUB">
+        <span class="brand__logo" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect x="2" y="2" width="32" height="32" rx="9" fill="#18541D" />
+            <path
+              d="M18 8.5C13 8.5 9.5 12.2 9.5 17.5C9.5 22.1 12.6 25.5 17 26.7C17 22.8 19.2 18.8 24.5 15.8C21.2 18.8 19.4 22.5 19.4 27C24.2 26.2 26.8 22.1 26.8 17.2C26.8 12.2 23.2 8.5 18 8.5Z"
+              fill="#E9F5EB" />
+            <path d="M12.8 20.2C15.5 16.8 19.8 14 25 13" stroke="#18541D" stroke-width="1.7" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__text">ECOEDU <strong>HUB</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация" data-i18n-aria="aria.mainNav">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Главная</a>
+        <a href="index.html#about" class="nav__link" data-i18n="nav.about">О платформе</a>
+        <a href="education.html#eco-pedagog" class="nav__link" data-i18n="nav.pedagog">Эко-педагог</a>
+        <a href="didactic.html" class="nav__link" data-i18n="nav.cartoon">Мультфильм</a>
+        <a href="education.html#games" class="nav__link" data-i18n="nav.games">Игры</a>
+        <a href="education.html#materials" class="nav__link" data-i18n="nav.materials">Материалы</a>
+        <a href="events.html#actions" class="nav__link" data-i18n="nav.actions">Акции</a>
+        <a href="#contacts" class="nav__link" data-i18n="nav.contacts">Контакты</a>
+
+        <!-- Mobile-only mirror of the 5 main menu sections -->
+        <div class="nav__mobile-sections">
+          <div class="nav__mobile-label" data-i18n="subnav.label">Основные разделы</div>
+          <a href="normative.html" class="nav__link nav__link--section"><span class="subnav__num">1</span><span data-i18n="menu.normative">Нормативные документы</span></a>
+          <a href="education.html" class="nav__link nav__link--section is-active"><span class="subnav__num">2</span><span data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</span></a>
+          <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer" class="nav__link nav__link--section"><span class="subnav__num">3</span><span data-i18n="menu.survey">Анкетирование</span></a>
+          <a href="didactic.html" class="nav__link nav__link--section"><span class="subnav__num">4</span><span data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</span></a>
+          <a href="events.html" class="nav__link nav__link--section"><span class="subnav__num">5</span><span data-i18n="menu.events">Мероприятия и фотоматериалы</span></a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria="aria.langSwitch">
+          <button type="button" class="lang-switch__btn" data-lang="kz" aria-pressed="false">KZ</button>
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+        </div>
+        <button type="button" class="icon-btn" id="searchOpenBtn" aria-label="Поиск по платформе" title="Поиск" data-i18n-aria="aria.search" data-i18n-title="aria.searchTitle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" data-i18n-aria="aria.openMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MAIN MENU BAR: 5 Official Platform Sections -->
+    <div class="header__subnav">
+      <div class="container">
+        <nav class="subnav" id="mainSectionsNav" aria-label="Основные разделы меню" data-i18n-aria="aria.subNav">
+          <a href="normative.html" class="subnav__link">
+            <span class="subnav__num">1</span>
+            <span class="subnav__text" data-i18n="menu.normative">Нормативные документы</span>
+          </a>
+          <a href="education.html" class="subnav__link is-active">
+            <span class="subnav__num">2</span>
+            <span class="subnav__text" data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</span>
+          </a>
+          <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer" class="subnav__link">
+            <span class="subnav__num">3</span>
+            <span class="subnav__text" data-i18n="menu.survey">Анкетирование</span>
+          </a>
+          <a href="didactic.html" class="subnav__link">
+            <span class="subnav__num">4</span>
+            <span class="subnav__text" data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</span>
+          </a>
+          <a href="events.html" class="subnav__link">
+            <span class="subnav__num">5</span>
+            <span class="subnav__text" data-i18n="menu.events">Мероприятия и фотоматериалы</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Навигационная цепочка" data-i18n-aria="aria.breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Главная</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</span>
+        </nav>
+        <div class="page-hero__row">
+          <span class="page-hero__num">2</span>
+          <h1 class="page-hero__title" data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2.2: 2. ОБРАЗОВАТЕЛЬНАЯ И ВОСПИТАТЕЛЬНАЯ ДЕЯТЕЛЬНОСТЬ -->
+    <section class="section" id="edu-activity">
+      <div class="container">
+        <div class="section-card">
+          <div class="section-badge" data-i18n="eduActivity.badge">2. Образовательная и воспитательная деятельность</div>
+          <h2 class="section-title" data-i18n="eduActivity.title">Системный подход к экологическому обучению и воспитанию</h2>
+          <p class="section-subtitle" data-i18n="eduActivity.subtitle">
+            Объединяем учебные программы, воспитательные практики, практические занятия и цифровую интерактивную среду для всех ступеней образования.
+          </p>
+
+          <div class="edu-activity__grid">
+            <a href="#eco-pedagog" class="edu-card">
+              <span class="edu-card__num">01</span>
+              <h3 data-i18n="eduActivity.card1.title">Учебные и авторские программы</h3>
+              <p data-i18n="eduActivity.card1.desc">Реализация авторской программы «Эко-педагог», календарно-тематическое планирование и возрастные модули.</p>
+              <span class="edu-card__link" data-i18n="btn.learnMore">Перейти →</span>
+            </a>
+
+            <a href="#materials" class="edu-card">
+              <span class="edu-card__num">02</span>
+              <h3 data-i18n="eduActivity.card2.title">Воспитательная работа и сценарии</h3>
+              <p data-i18n="eduActivity.card2.desc">Тематические классные часы, экологические праздники, беседы и проекты по формированию эко-культуры.</p>
+              <span class="edu-card__link" data-i18n="btn.learnMore">Перейти →</span>
+            </a>
+
+            <a href="#games" class="edu-card">
+              <span class="edu-card__num">03</span>
+              <h3 data-i18n="eduActivity.card3.title">Игровые и цифровые практики</h3>
+              <p data-i18n="eduActivity.card3.desc">Интерактивные тренажёры, эко-квесты и практические задания для закрепления экологических знаний.</p>
+              <span class="edu-card__link" data-i18n="btn.learnMore">Перейти →</span>
+            </a>
+
+            <a href="didactic.html" class="edu-card">
+              <span class="edu-card__num">04</span>
+              <h3 data-i18n="eduActivity.card4.title">Анимационно-дидактическое сопровождение</h3>
+              <p data-i18n="eduActivity.card4.desc">Использование двуязычного пособия «Эко-друзья – Защитники природы» в дошкольных и школьных группах.</p>
+              <span class="edu-card__link" data-i18n="btn.learnMore">Перейти →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: АВТОРСКАЯ ПРОГРАММА «ЭКО-ПЕДАГОГ» -->
+    <section class="section section--soft" id="eco-pedagog">
+      <div class="container">
+        <div class="section-card">
+          <div class="section-badge" data-i18n="pedagog.badge">Эко-педагог</div>
+
+          <div class="pedagog__header">
+            <h2 class="section-title" data-i18n-html="pedagog.title">Авторская программа<br />«Эко-педагог»</h2>
+            <p class="section-subtitle" data-i18n="pedagog.subtitle">
+              Комплексная программа экологического образования и воспитания для дошкольных учреждений, школ и
+              организаций дополнительного образования.
+            </p>
+          </div>
+
+          <div class="pedagog__body">
+            <div class="pedagog__photo">
+              <img src="assets/eco-pedagog-class.jpg" alt="Занятия по программе «Эко-педагог» с детьми" data-i18n-alt="pedagog.imgAlt" />
+            </div>
+
+            <ul class="pedagog__list">
+              <li class="pedagog__item">
+                <span class="soft-circle-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+                  </svg>
+                </span>
+                <span data-i18n="pedagog.item1">Методики и занятия для разных возрастов</span>
+              </li>
+              <li class="pedagog__item">
+                <span class="soft-circle-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="18" rx="2" />
+                    <path d="M16 2v4M8 2v4M3 10h18M8 14h8M8 18h5" />
+                  </svg>
+                </span>
+                <span data-i18n="pedagog.item2">Планы и сценарии занятий</span>
+              </li>
+              <li class="pedagog__item">
+                <span class="soft-circle-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M12 2v4M4.93 4.93l2.83 2.83M2 12h4M19.07 4.93l-2.83 2.83M22 12h-4" />
+                    <path d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z" />
+                    <path d="M12 18v4" />
+                  </svg>
+                </span>
+                <span data-i18n="pedagog.item3">Экологические праздники и мероприятия</span>
+              </li>
+              <li class="pedagog__item">
+                <span class="soft-circle-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M9 11l3 3L22 4" />
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                  </svg>
+                </span>
+                <span data-i18n="pedagog.item4">Диагностика и оценка экологического развития</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pedagog__audience">
+            <h3 data-i18n="pedagog.audienceTitle">Для кого программа?</h3>
+            <div class="audience-grid">
+              <div class="audience-tile">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="16" cy="11" r="4.5" />
+                  <path d="M9 26c0-4 3.1-7 7-7s7 3 7 7" />
+                </svg>
+                <span data-i18n="audience.preschool">Дошкольники</span>
+              </div>
+              <div class="audience-tile">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="16" cy="10" r="4.5" />
+                  <path d="M8 26c0-4.5 3.6-7.5 8-7.5s8 3 8 7.5" />
+                  <path d="M12 20l4 3 4-3" />
+                </svg>
+                <span data-i18n="audience.school">Школьники</span>
+              </div>
+              <div class="audience-tile">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M6 12l10-5 10 5-10 5-10-5Z" />
+                  <path d="M10 14.5v5.5c2 2 10 2 12 0v-5.5" />
+                </svg>
+                <span data-i18n="audience.students">Студенты</span>
+              </div>
+              <div class="audience-tile">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="16" cy="10" r="4" />
+                  <path d="M9 26c0-4 3.1-7 7-7s7 3 7 7" />
+                  <path d="M22 12h4v6h-4" />
+                </svg>
+                <span data-i18n="audience.teachers">Педагоги</span>
+              </div>
+              <div class="audience-tile">
+                <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="16" cy="10" r="4" />
+                  <path d="M8 26c0-4.2 3.6-7 8-7s8 2.8 8 7" />
+                  <path d="M16 14v5" />
+                </svg>
+                <span data-i18n="audience.educators">Воспитатели</span>
+              </div>
+            </div>
+            <div class="section-card__cta">
+              <button type="button" class="btn btn--primary" data-open-modal="pedagogModal" data-i18n="pedagog.cta">Подробнее о программе</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: ИНТЕРАКТИВНЫЕ ИГРЫ -->
+    <section class="section section--soft" id="games">
+      <div class="container">
+        <div class="section-card">
+          <div class="section-badge" data-i18n="games.badge">Интерактивные игры</div>
+
+          <div class="games__header">
+            <h2 class="section-title section-title--center" data-i18n="games.title">Учись играя!</h2>
+            <p class="section-subtitle section-subtitle--center" data-i18n="games.subtitle">
+              Интерактивные игры помогают понять важные экологические темы и закрепить знания на практике.
+            </p>
+          </div>
+
+          <div class="games__tabs" role="tablist" aria-label="Фильтр игр по возрасту" data-i18n-aria="games.tabsAria">
+            <button type="button" class="tab-btn is-active" data-game-filter="all" role="tab" aria-selected="true" data-i18n="games.tabAll">Все игры</button>
+            <button type="button" class="tab-btn" data-game-filter="preschool" role="tab" aria-selected="false" data-i18n="games.tabPreschool">Для дошкольников</button>
+            <button type="button" class="tab-btn" data-game-filter="school" role="tab" aria-selected="false" data-i18n="games.tabSchool">Для школьников</button>
+            <button type="button" class="tab-btn" data-game-filter="students" role="tab" aria-selected="false" data-i18n="games.tabStudents">Для студентов</button>
+          </div>
+
+          <div class="games__grid" id="gamesGrid">
+            <article class="game-card" data-category="preschool school" data-game-id="sort">
+              <div class="game-card__thumb">
+                <img src="assets/game-sort.svg" alt="Сортируй отходы" data-i18n-alt="games.sort.title" />
+                <span class="game-card__play-tag" data-i18n="games.playTag">Играть ▶</span>
+              </div>
+              <h3 class="game-card__title" data-i18n="games.sort.title">Сортируй отходы</h3>
+            </article>
+
+            <article class="game-card" data-category="school students" data-game-id="planet">
+              <div class="game-card__thumb">
+                <img src="assets/game-planet.svg" alt="Спаси планету" data-i18n-alt="games.planet.title" />
+                <span class="game-card__play-tag" data-i18n="games.playTag">Играть ▶</span>
+              </div>
+              <h3 class="game-card__title" data-i18n="games.planet.title">Спаси планету</h3>
+            </article>
+
+            <article class="game-card" data-category="school students" data-game-id="rivers">
+              <div class="game-card__thumb">
+                <img src="assets/game-rivers.svg" alt="Чистые реки" data-i18n-alt="games.rivers.title" />
+                <span class="game-card__play-tag" data-i18n="games.playTag">Играть ▶</span>
+              </div>
+              <h3 class="game-card__title" data-i18n="games.rivers.title">Чистые реки</h3>
+            </article>
+
+            <article class="game-card" data-category="preschool" data-game-id="forest">
+              <div class="game-card__thumb">
+                <img src="assets/game-forest.svg" alt="Лесные друзья" data-i18n-alt="games.forest.title" />
+                <span class="game-card__play-tag" data-i18n="games.playTag">Играть ▶</span>
+              </div>
+              <h3 class="game-card__title" data-i18n="games.forest.title">Лесные друзья</h3>
+            </article>
+
+            <article class="game-card" data-category="school students" data-game-id="quest">
+              <div class="game-card__thumb">
+                <img src="assets/game-quest.svg" alt="Эко-квест" data-i18n-alt="games.quest.title" />
+                <span class="game-card__play-tag" data-i18n="games.playTag">Играть ▶</span>
+              </div>
+              <h3 class="game-card__title" data-i18n="games.quest.title">Эко-квест</h3>
+            </article>
+
+            <article class="game-card" data-category="preschool school students" data-game-id="plant">
+              <div class="game-card__thumb">
+                <img src="assets/game-plant.svg" alt="Угадай растение" data-i18n-alt="games.plant.title" />
+                <span class="game-card__play-tag" data-i18n="games.playTag">Играть ▶</span>
+              </div>
+              <h3 class="game-card__title" data-i18n="games.plant.title">Угадай растение</h3>
+            </article>
+          </div>
+
+          <div class="section-card__cta">
+            <button type="button" class="btn btn--primary" id="showAllGamesBtn" data-i18n="games.tabAll">Все игры</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: МЕТОДИЧЕСКИЕ МАТЕРИАЛЫ (FULL-PAGE SECTION) -->
+    <section class="materials-full" id="materials">
+      <div class="materials-full__inner">
+        <div class="materials-full__top">
+          <div class="materials-full__intro">
+            <div class="section-badge" data-i18n="materials.badge">Методические материалы</div>
+            <h2 class="section-title" data-i18n="materials.title">Библиотека ресурсов для педагогов и воспитателей</h2>
+            <p class="section-subtitle" data-i18n="materials.subtitle">
+              Готовые планы уроков, рабочие тетради, презентации, сценарии праздников и диагностические чек-листы для
+              проведения экологических занятий во всех возрастных группах.
+            </p>
+          </div>
+
+          <div class="materials-full__summary">
+            <div class="materials-kpi">
+              <strong>1000+</strong>
+              <span data-i18n="materials.kpi1">готовых материалов</span>
+            </div>
+            <div class="materials-kpi">
+              <strong>RU / KZ</strong>
+              <span data-i18n="materials.kpi2">на двух языках</span>
+            </div>
+            <div class="materials-kpi">
+              <strong>PDF • PPTX</strong>
+              <span data-i18n="materials.kpi3">удобные форматы</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="materials-full__toolbar">
+          <div class="materials-tabs" role="tablist" aria-label="Категории методических материалов" data-i18n-aria="materials.tabsAria">
+            <button type="button" class="tab-btn is-active" data-mat-filter="all" role="tab" aria-selected="true" data-i18n="materials.tabAll">Все материалы</button>
+            <button type="button" class="tab-btn" data-mat-filter="preschool" role="tab"
+              aria-selected="false" data-i18n="audience.preschool">Дошкольники</button>
+            <button type="button" class="tab-btn" data-mat-filter="school" role="tab"
+              aria-selected="false" data-i18n="audience.school">Школьники</button>
+            <button type="button" class="tab-btn" data-mat-filter="students" role="tab"
+              aria-selected="false" data-i18n="audience.students">Студенты</button>
+            <button type="button" class="tab-btn" data-mat-filter="teachers" role="tab"
+              aria-selected="false" data-i18n="audience.teachers">Педагоги</button>
+          </div>
+
+          <div class="materials-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+            <input type="search" id="materialsSearchInput" placeholder="Поиск по материалам..."
+              aria-label="Поиск по методическим материалам"
+              data-i18n-placeholder="materials.searchPlaceholder"
+              data-i18n-aria="materials.searchAria" />
+          </div>
+        </div>
+
+        <div class="materials-full__grid" id="materialsGrid">
+          <article class="material-card" data-mat-category="preschool teachers">
+            <div class="material-card__head">
+              <span class="material-card__tag" data-i18n="materials.m1.tag">PDF • Дошкольники</span>
+              <span class="material-card__meta" data-i18n="materials.m1.meta">42 стр. • 4.2 МБ</span>
+            </div>
+            <h3 data-i18n="materials.m1.title">Азбука природы для малышей</h3>
+            <p data-i18n="materials.m1.desc">Сборник из 24 игровых занятий, раскрасок, загадок и наглядных карточек для детских садов.</p>
+            <div class="material-card__footer">
+              <button type="button" class="btn btn--primary-sm" data-download-i18n="materials.m1.title" data-i18n="materials.downloadPdf">Скачать PDF</button>
+              <button type="button" class="btn btn--outline-sm" data-open-modal="pedagogModal" data-i18n="btn.details">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="material-card" data-mat-category="school teachers">
+            <div class="material-card__head">
+              <span class="material-card__tag" data-i18n="materials.m2.tag">PDF • Школьники</span>
+              <span class="material-card__meta" data-i18n="materials.m2.meta">36 стр. • 3.8 МБ</span>
+            </div>
+            <h3 data-i18n="materials.m2.title">Эко-лаборатория в классе</h3>
+            <p data-i18n="materials.m2.desc">Пошаговые методические рекомендации по проведению школьных опытов с водой, воздухом и почвой.</p>
+            <div class="material-card__footer">
+              <button type="button" class="btn btn--primary-sm" data-download-i18n="materials.m2.title" data-i18n="materials.downloadPdf">Скачать PDF</button>
+              <button type="button" class="btn btn--outline-sm" data-open-modal="pedagogModal" data-i18n="btn.details">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="material-card" data-mat-category="teachers preschool school">
+            <div class="material-card__head">
+              <span class="material-card__tag" data-i18n="materials.m3.tag">PPTX • Педагоги</span>
+              <span class="material-card__meta" data-i18n="materials.m3.meta">58 слайдов • 12 МБ</span>
+            </div>
+            <h3 data-i18n="materials.m3.title">Сценарии экологических праздников</h3>
+            <p data-i18n="materials.m3.desc">Готовые презентации и сценарии к Дню Земли, Дню воды, Дню птиц и осенним эко-неделям.</p>
+            <div class="material-card__footer">
+              <button type="button" class="btn btn--primary-sm"
+                data-download-i18n="materials.m3.title" data-i18n="materials.downloadPptx">Скачать PPTX</button>
+              <button type="button" class="btn btn--outline-sm" data-open-modal="pedagogModal" data-i18n="btn.details">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="material-card" data-mat-category="preschool">
+            <div class="material-card__head">
+              <span class="material-card__tag" data-i18n="materials.m4.tag">PDF • Дошкольники</span>
+              <span class="material-card__meta" data-i18n="materials.m4.meta">28 стр. • 5.1 МБ</span>
+            </div>
+            <h3 data-i18n="materials.m4.title">Рабочая тетрадь «Юный эколог»</h3>
+            <p data-i18n="materials.m4.desc">Интерактивные задания на логику, сортировку отходов и знакомство с животными Казахстана.</p>
+            <div class="material-card__footer">
+              <button type="button" class="btn btn--primary-sm" data-download-i18n="materials.m4.title" data-i18n="materials.downloadPdf">Скачать PDF</button>
+              <button type="button" class="btn btn--outline-sm" data-open-modal="pedagogModal" data-i18n="btn.details">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="material-card" data-mat-category="school">
+            <div class="material-card__head">
+              <span class="material-card__tag" data-i18n="materials.m5.tag">DOCX • Школьники</span>
+              <span class="material-card__meta" data-i18n="materials.m5.meta">18 уроков • 2.4 МБ</span>
+            </div>
+            <h3 data-i18n="materials.m5.title">Поурочные планы «Эко-грамотность»</h3>
+            <p data-i18n="materials.m5.desc">Полный календарно-тематический план факультатива для 5–9 классов с критериями оценивания.</p>
+            <div class="material-card__footer">
+              <button type="button" class="btn btn--primary-sm" data-download-i18n="materials.m5.title" data-i18n="materials.downloadDocx">Скачать DOCX</button>
+              <button type="button" class="btn btn--outline-sm" data-open-modal="pedagogModal" data-i18n="btn.details">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="material-card" data-mat-category="students">
+            <div class="material-card__head">
+              <span class="material-card__tag" data-i18n="materials.m6.tag">PDF • Студенты</span>
+              <span class="material-card__meta" data-i18n="materials.m6.meta">64 стр. • 6.0 МБ</span>
+            </div>
+            <h3 data-i18n="materials.m6.title">Методика экологического мониторинга</h3>
+            <p data-i18n="materials.m6.desc">Практическое руководство для студентов и научных кружков по полевым исследованиям и анализу данных.</p>
+            <div class="material-card__footer">
+              <button type="button" class="btn btn--primary-sm"
+                data-download-i18n="materials.m6.title" data-i18n="materials.downloadPdf">Скачать PDF</button>
+              <button type="button" class="btn btn--outline-sm" data-open-modal="pedagogModal" data-i18n="btn.details">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="material-card" data-mat-category="teachers">
+            <div class="material-card__head">
+              <span class="material-card__tag" data-i18n="materials.m7.tag">PDF • Педагоги</span>
+              <span class="material-card__meta" data-i18n="materials.m7.meta">22 стр. • 1.9 МБ</span>
+            </div>
+            <h3 data-i18n="materials.m7.title">Диагностика экологического развития</h3>
+            <p data-i18n="materials.m7.desc">Анкеты, карты наблюдений и чек-листы для оценки уровня экологической культуры обучающихся.</p>
+            <div class="material-card__footer">
+              <button type="button" class="btn btn--primary-sm"
+                data-download-i18n="materials.m7.title" data-i18n="materials.downloadPdf">Скачать PDF</button>
+              <button type="button" class="btn btn--outline-sm" data-open-modal="pedagogModal" data-i18n="btn.details">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="material-card" data-mat-category="students school">
+            <div class="material-card__head">
+              <span class="material-card__tag" data-i18n="materials.m8.tag">PPTX • Школьники и студенты</span>
+              <span class="material-card__meta" data-i18n="materials.m8.meta">40 слайдов • 9.5 МБ</span>
+            </div>
+            <h3 data-i18n="materials.m8.title">Устойчивое развитие и зелёные привычки</h3>
+            <p data-i18n="materials.m8.desc">Современная визуальная презентация с кейсами по энергосбережению, переработке и климату.</p>
+            <div class="material-card__footer">
+              <button type="button" class="btn btn--primary-sm"
+                data-download-i18n="materials.m8.title" data-i18n="materials.downloadPptx">Скачать PPTX</button>
+              <button type="button" class="btn btn--outline-sm" data-open-modal="pedagogModal" data-i18n="btn.details">Подробнее</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="materials-full__bottom">
+          <p data-i18n="materials.bottomText">Есть авторская разработка или сценарий экологического занятия? Поделитесь с сообществом педагогов!</p>
+          <button type="button" class="btn btn--primary" data-open-modal="projectModal" data-i18n="materials.uploadBtn">Загрузить свой материал</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER / КОНТАКТЫ -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="brand">
+          <span class="brand__logo" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <rect x="2" y="2" width="32" height="32" rx="9" fill="#18541D" />
+              <path
+                d="M18 8.5C13 8.5 9.5 12.2 9.5 17.5C9.5 22.1 12.6 25.5 17 26.7C17 22.8 19.2 18.8 24.5 15.8C21.2 18.8 19.4 22.5 19.4 27C24.2 26.2 26.8 22.1 26.8 17.2C26.8 12.2 23.2 8.5 18 8.5Z"
+                fill="#E9F5EB" />
+              <path d="M12.8 20.2C15.5 16.8 19.8 14 25 13" stroke="#18541D" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand__text">ECOEDU <strong>HUB</strong></span>
+        </a>
+        <p class="footer__tagline" data-i18n="footer.tagline">
+          Интерактивная цифровая платформа экологического образования. Учимся. Исследуем. Создаём. Сохраняем природу!
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="subnav.label">Основные разделы</h4>
+        <a href="normative.html" data-i18n="menu.normative">Нормативные документы</a>
+        <a href="education.html" data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</a>
+        <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer" data-i18n="menu.survey">Анкетирование</a>
+        <a href="didactic.html" data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</a>
+        <a href="events.html" data-i18n="menu.events">Мероприятия и фотоматериалы</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.features">Возможности</h4>
+        <a href="index.html#about" data-i18n="nav.about">О платформе</a>
+        <a href="education.html#eco-pedagog" data-i18n="nav.pedagog">Эко-педагог</a>
+        <a href="education.html#games" data-i18n="nav.games">Игры</a>
+        <a href="education.html#materials" data-i18n="nav.materials">Материалы</a>
+        <a href="events.html#actions" data-i18n="nav.actions">Акции</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.contacts">Контакты</h4>
+        <p data-i18n="footer.country">Республика Казахстан</p>
+        <p>Email: <a href="mailto:info@ecoeduhub.kz">info@ecoeduhub.kz</a></p>
+        <p><span data-i18n="footer.telLabel">Тел.:</span> <a href="tel:+77001234567">+7 (700) 123-45-67</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p data-i18n="footer.copyright">© 2026 ECOEDU HUB. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALS -->
+  <!-- Search Modal -->
+  <div class="modal" id="searchModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть" data-i18n-aria="aria.close">✕</button>
+      <h3 data-i18n="modal.search.title">Поиск по платформе</h3>
+      <input type="search" id="searchInput" class="form-input"
+        placeholder="Например: Эко-педагог, игры, мультфильм, материалы..."
+        data-i18n-placeholder="modal.search.placeholder" />
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Eco-Pedagog Details Modal -->
+  <div class="modal" id="pedagogModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--lg">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть" data-i18n-aria="aria.close">✕</button>
+      <div class="section-badge" data-i18n="pedagog.badge">Эко-педагог</div>
+      <h3 data-i18n="pedagog.modalTitle">Авторская программа «Эко-педагог»</h3>
+      <p class="modal__text" data-i18n="pedagog.modalText">
+        Программа включает 4 возрастных модуля (3–6 лет, 7–11 лет, 12–16 лет, студенты и педагоги), готовые поурочные
+        планы, сценарии праздников и инструменты диагностики экологической культуры.
+      </p>
+      <div class="modal__actions">
+        <a href="#materials" class="btn btn--primary" data-close-modal data-i18n="pedagog.modalBtn">Перейти к материалам</a>
+        <button type="button" class="btn btn--outline" data-close-modal data-i18n="btn.close">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Game Modal -->
+  <div class="modal" id="gameModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--lg">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть" data-i18n-aria="aria.close">✕</button>
+      <div class="section-badge" data-i18n="games.modalBadge">Интерактивная игра</div>
+      <h3 id="gameModalTitle" data-i18n="games.sort.title">Сортируй отходы</h3>
+      <div id="gameModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Submit Material Modal -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть" data-i18n-aria="aria.close">✕</button>
+      <h3 data-i18n="modal.project.title">Загрузить методический материал</h3>
+      <form class="modal-form" data-demo-form-i18n="modal.project.toast">
+        <label class="form-label"><span data-i18n="modal.project.name">Название материала</span>
+          <input type="text" class="form-input" required placeholder="Сценарий экологического урока для 4 класса" data-i18n-placeholder="modal.project.namePlaceholder" />
+        </label>
+        <label class="form-label"><span data-i18n="modal.project.audience">Аудитория</span>
+          <select class="form-input">
+            <option data-i18n="audience.preschool">Дошкольники</option>
+            <option data-i18n="audience.school">Школьники</option>
+            <option data-i18n="audience.students">Студенты</option>
+            <option data-i18n="audience.teachersAndEducators">Педагоги и воспитатели</option>
+          </select>
+        </label>
+        <label class="form-label"><span data-i18n="modal.project.desc">Краткое описание</span>
+          <textarea class="form-input" rows="3" required
+            placeholder="Опишите содержание и цель методической разработки..." data-i18n-placeholder="modal.project.descPlaceholder"></textarea>
+        </label>
+        <button type="submit" class="btn btn--primary btn--full" data-i18n="modal.project.submit">Отправить материал</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

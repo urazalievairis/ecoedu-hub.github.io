@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#DDF4FF"/>
+      <stop offset="100%" stop-color="#9BD9F7"/>
+    </radialGradient>
+    <radialGradient id="earth" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#58C4F6"/>
+      <stop offset="100%" stop-color="#1E82C4"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <!-- Fluffy clouds -->
+  <g fill="#FFFFFF" opacity="0.92">
+    <ellipse cx="72" cy="68" rx="38" ry="16"/>
+    <ellipse cx="96" cy="60" rx="24" ry="14"/>
+    <ellipse cx="328" cy="82" rx="40" ry="16"/>
+    <ellipse cx="305" cy="74" rx="22" ry="13"/>
+    <ellipse cx="80" cy="242" rx="44" ry="16"/>
+    <ellipse cx="324" cy="238" rx="42" ry="15"/>
+  </g>
+  <!-- Floating leaves -->
+  <path d="M78 135c12-16 30-16 38-6-10 14-26 18-38 6z" fill="#43A047"/>
+  <path d="M322 142c-12-16-30-16-38-6 10 14 26 18 38 6z" fill="#5CB85C"/>
+  <path d="M292 52c8-12 20-12 26-4-7 10-18 12-26 4z" fill="#66BB6A"/>
+
+  <!-- Cute Earth -->
+  <circle cx="200" cy="154" r="88" fill="#196DA6" opacity="0.16" transform="translate(0,12)"/>
+  <circle cx="200" cy="154" r="84" fill="url(#earth)"/>
+  <!-- Continents -->
+  <path d="M135 126c14-20 40-34 62-28 14 4 12 22 2 28-14 8-14 24-28 30-14 6-34-4-36-30z" fill="#4CB853"/>
+  <path d="M222 106c18-6 44 10 52 34 6 18-10 38-24 44-16 6-26-10-22-26 4-16-20-46-6-52z" fill="#43A047"/>
+  <path d="M168 194c16-8 38-6 50 8 8 10 2 24-12 28-20 4-44-12-38-36z" fill="#52C058"/>
+  <!-- Sprout on top -->
+  <path d="M200 72c0-18 0-26 0-30" stroke="#2E7D32" stroke-width="5" stroke-linecap="round"/>
+  <path d="M200 50c-16-14-34-10-38 2 14 10 28 8 38-2z" fill="#4CAF50"/>
+  <path d="M200 46c16-14 34-10 38 2-14 10-28 8-38-2z" fill="#66BB6A"/>
+  <!-- Cute face -->
+  <circle cx="176" cy="150" r="8" fill="#1B2A20"/>
+  <circle cx="179" cy="147" r="2.8" fill="#FFFFFF"/>
+  <circle cx="224" cy="150" r="8" fill="#1B2A20"/>
+  <circle cx="227" cy="147" r="2.8" fill="#FFFFFF"/>
+  <ellipse cx="162" cy="162" rx="9" ry="5" fill="#FF8A80" opacity="0.55"/>
+  <ellipse cx="238" cy="162" rx="9" ry="5" fill="#FF8A80" opacity="0.55"/>
+  <path d="M185 168c6 10 24 10 30 0" stroke="#1B2A20" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+</svg>

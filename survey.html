@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3. Анкетирование — ECOEDU HUB</title>
+  <meta name="description"
+    content="ECOEDU HUB — единая цифровая образовательная платформа экологических знаний, инноваций и инициатив для нового поколения." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-page-title="page.title.survey">
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="ECOEDU HUB">
+        <span class="brand__logo" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect x="2" y="2" width="32" height="32" rx="9" fill="#18541D" />
+            <path
+              d="M18 8.5C13 8.5 9.5 12.2 9.5 17.5C9.5 22.1 12.6 25.5 17 26.7C17 22.8 19.2 18.8 24.5 15.8C21.2 18.8 19.4 22.5 19.4 27C24.2 26.2 26.8 22.1 26.8 17.2C26.8 12.2 23.2 8.5 18 8.5Z"
+              fill="#E9F5EB" />
+            <path d="M12.8 20.2C15.5 16.8 19.8 14 25 13" stroke="#18541D" stroke-width="1.7" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__text">ECOEDU <strong>HUB</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация" data-i18n-aria="aria.mainNav">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Главная</a>
+        <a href="index.html#about" class="nav__link" data-i18n="nav.about">О платформе</a>
+        <a href="education.html#eco-pedagog" class="nav__link" data-i18n="nav.pedagog">Эко-педагог</a>
+        <a href="didactic.html" class="nav__link" data-i18n="nav.cartoon">Мультфильм</a>
+        <a href="education.html#games" class="nav__link" data-i18n="nav.games">Игры</a>
+        <a href="education.html#materials" class="nav__link" data-i18n="nav.materials">Материалы</a>
+        <a href="events.html#actions" class="nav__link" data-i18n="nav.actions">Акции</a>
+        <a href="#contacts" class="nav__link" data-i18n="nav.contacts">Контакты</a>
+
+        <!-- Mobile-only mirror of the 5 main menu sections -->
+        <div class="nav__mobile-sections">
+          <div class="nav__mobile-label" data-i18n="subnav.label">Основные разделы</div>
+          <a href="normative.html" class="nav__link nav__link--section"><span class="subnav__num">1</span><span data-i18n="menu.normative">Нормативные документы</span></a>
+          <a href="education.html" class="nav__link nav__link--section"><span class="subnav__num">2</span><span data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</span></a>
+          <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer" class="nav__link nav__link--section is-active"><span class="subnav__num">3</span><span data-i18n="menu.survey">Анкетирование</span></a>
+          <a href="didactic.html" class="nav__link nav__link--section"><span class="subnav__num">4</span><span data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</span></a>
+          <a href="events.html" class="nav__link nav__link--section"><span class="subnav__num">5</span><span data-i18n="menu.events">Мероприятия и фотоматериалы</span></a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria="aria.langSwitch">
+          <button type="button" class="lang-switch__btn" data-lang="kz" aria-pressed="false">KZ</button>
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+        </div>
+        <button type="button" class="icon-btn" id="searchOpenBtn" aria-label="Поиск по платформе" title="Поиск" data-i18n-aria="aria.search" data-i18n-title="aria.searchTitle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" data-i18n-aria="aria.openMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MAIN MENU BAR: 5 Official Platform Sections -->
+    <div class="header__subnav">
+      <div class="container">
+        <nav class="subnav" id="mainSectionsNav" aria-label="Основные разделы меню" data-i18n-aria="aria.subNav">
+          <a href="normative.html" class="subnav__link">
+            <span class="subnav__num">1</span>
+            <span class="subnav__text" data-i18n="menu.normative">Нормативные документы</span>
+          </a>
+          <a href="education.html" class="subnav__link">
+            <span class="subnav__num">2</span>
+            <span class="subnav__text" data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</span>
+          </a>
+          <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer" class="subnav__link is-active">
+            <span class="subnav__num">3</span>
+            <span class="subnav__text" data-i18n="menu.survey">Анкетирование</span>
+          </a>
+          <a href="didactic.html" class="subnav__link">
+            <span class="subnav__num">4</span>
+            <span class="subnav__text" data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</span>
+          </a>
+          <a href="events.html" class="subnav__link">
+            <span class="subnav__num">5</span>
+            <span class="subnav__text" data-i18n="menu.events">Мероприятия и фотоматериалы</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Навигационная цепочка" data-i18n-aria="aria.breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Главная</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="menu.survey">Анкетирование</span>
+        </nav>
+        <div class="page-hero__row">
+          <span class="page-hero__num">3</span>
+          <h1 class="page-hero__title" data-i18n="menu.survey">Анкетирование</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7.5: 3. АНКЕТИРОВАНИЕ / САУАЛНАМА -->
+    <section class="section" id="survey">
+      <div class="container">
+        <div class="section-card">
+          <div class="section-badge" data-i18n="survey.badge">3. Анкетирование</div>
+          <h2 class="section-title" data-i18n="survey.title">Анкетирование и мониторинг экологической культуры</h2>
+          <p class="section-subtitle" data-i18n="survey.subtitle">
+            Пройдите короткую анкету для педагогов, обучающихся и родителей — ваши ответы помогают развивать содержание платформы и оценивать уровень экологической грамотности.
+          </p>
+
+          <form class="survey-form" id="ecoSurveyForm">
+            <div class="survey-form__grid">
+              <div class="survey-field">
+                <label class="form-label" for="surveyRole" data-i18n="survey.q1">1. Ваша категория участника</label>
+                <select id="surveyRole" class="form-input" required>
+                  <option value="teacher" data-i18n="survey.role.teacher">Педагог / Воспитатель</option>
+                  <option value="student" data-i18n="survey.role.student">Школьник / Студент</option>
+                  <option value="parent" data-i18n="survey.role.parent">Родитель</option>
+                  <option value="researcher" data-i18n="survey.role.researcher">Методист / Исследователь</option>
+                </select>
+              </div>
+
+              <div class="survey-field">
+                <label class="form-label" for="surveyHabit" data-i18n="survey.q2">2. Как часто вы применяете экологические практики в обучении или быту?</label>
+                <select id="surveyHabit" class="form-input" required>
+                  <option value="daily" data-i18n="survey.habit.daily">Ежедневно и системно</option>
+                  <option value="weekly" data-i18n="survey.habit.weekly">Несколько раз в неделю</option>
+                  <option value="sometimes" data-i18n="survey.habit.sometimes">Периодически на мероприятиях</option>
+                  <option value="start" data-i18n="survey.habit.start">Только начинаю внедрять</option>
+                </select>
+              </div>
+
+              <div class="survey-field survey-field--full">
+                <span class="form-label" data-i18n="survey.q3">3. Какие материалы платформы наиболее полезны для вас?</span>
+                <div class="survey-choices">
+                  <label class="survey-chip"><input type="checkbox" name="topics" value="normative" checked /> <span data-i18n="menu.normative">Нормативные документы</span></label>
+                  <label class="survey-chip"><input type="checkbox" name="topics" value="didactic" checked /> <span data-i18n="survey.topic.didactic">Анимационно-дидактическое пособие</span></label>
+                  <label class="survey-chip"><input type="checkbox" name="topics" value="games" /> <span data-i18n="survey.topic.games">Интерактивные игры и квесты</span></label>
+                  <label class="survey-chip"><input type="checkbox" name="topics" value="methods" /> <span data-i18n="survey.topic.methods">Методические разработки</span></label>
+                </div>
+              </div>
+
+              <div class="survey-field survey-field--full">
+                <label class="form-label" for="surveyComment" data-i18n="survey.q4">4. Ваши предложения и пожелания по развитию ECOEDU HUB</label>
+                <textarea id="surveyComment" class="form-input" rows="3" placeholder="Поделитесь идеями или темами, которые вы хотели бы видеть на платформе..." data-i18n-placeholder="survey.commentPlaceholder"></textarea>
+              </div>
+            </div>
+
+            <div class="survey-form__footer">
+              <button type="submit" class="btn btn--primary" data-i18n="survey.submit">Отправить анкету</button>
+              <p class="survey-result" id="surveyResult" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER / КОНТАКТЫ -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="brand">
+          <span class="brand__logo" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <rect x="2" y="2" width="32" height="32" rx="9" fill="#18541D" />
+              <path
+                d="M18 8.5C13 8.5 9.5 12.2 9.5 17.5C9.5 22.1 12.6 25.5 17 26.7C17 22.8 19.2 18.8 24.5 15.8C21.2 18.8 19.4 22.5 19.4 27C24.2 26.2 26.8 22.1 26.8 17.2C26.8 12.2 23.2 8.5 18 8.5Z"
+                fill="#E9F5EB" />
+              <path d="M12.8 20.2C15.5 16.8 19.8 14 25 13" stroke="#18541D" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand__text">ECOEDU <strong>HUB</strong></span>
+        </a>
+        <p class="footer__tagline" data-i18n="footer.tagline">
+          Интерактивная цифровая платформа экологического образования. Учимся. Исследуем. Создаём. Сохраняем природу!
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="subnav.label">Основные разделы</h4>
+        <a href="normative.html" data-i18n="menu.normative">Нормативные документы</a>
+        <a href="education.html" data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</a>
+        <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer" data-i18n="menu.survey">Анкетирование</a>
+        <a href="didactic.html" data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</a>
+        <a href="events.html" data-i18n="menu.events">Мероприятия и фотоматериалы</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.features">Возможности</h4>
+        <a href="index.html#about" data-i18n="nav.about">О платформе</a>
+        <a href="education.html#eco-pedagog" data-i18n="nav.pedagog">Эко-педагог</a>
+        <a href="education.html#games" data-i18n="nav.games">Игры</a>
+        <a href="education.html#materials" data-i18n="nav.materials">Материалы</a>
+        <a href="events.html#actions" data-i18n="nav.actions">Акции</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.contacts">Контакты</h4>
+        <p data-i18n="footer.country">Республика Казахстан</p>
+        <p>Email: <a href="mailto:info@ecoeduhub.kz">info@ecoeduhub.kz</a></p>
+        <p><span data-i18n="footer.telLabel">Тел.:</span> <a href="tel:+77001234567">+7 (700) 123-45-67</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p data-i18n="footer.copyright">© 2026 ECOEDU HUB. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALS -->
+  <!-- Search Modal -->
+  <div class="modal" id="searchModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть" data-i18n-aria="aria.close">✕</button>
+      <h3 data-i18n="modal.search.title">Поиск по платформе</h3>
+      <input type="search" id="searchInput" class="form-input"
+        placeholder="Например: Эко-педагог, игры, мультфильм, материалы..."
+        data-i18n-placeholder="modal.search.placeholder" />
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,473 @@
+с
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Анимационно-дидактическое пособие «Эко-друзья – Защитники природы» — ECOEDU HUB</title>
+  <meta name="description"
+    content="ECOEDU HUB — единая цифровая образовательная платформа экологических знаний, инноваций и инициатив для нового поколения." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-page-title="page.title.didactic">
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="ECOEDU HUB">
+        <span class="brand__logo" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect x="2" y="2" width="32" height="32" rx="9" fill="#18541D" />
+            <path
+              d="M18 8.5C13 8.5 9.5 12.2 9.5 17.5C9.5 22.1 12.6 25.5 17 26.7C17 22.8 19.2 18.8 24.5 15.8C21.2 18.8 19.4 22.5 19.4 27C24.2 26.2 26.8 22.1 26.8 17.2C26.8 12.2 23.2 8.5 18 8.5Z"
+              fill="#E9F5EB" />
+            <path d="M12.8 20.2C15.5 16.8 19.8 14 25 13" stroke="#18541D" stroke-width="1.7" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__text">ECOEDU <strong>HUB</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация" data-i18n-aria="aria.mainNav">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Главная</a>
+        <a href="index.html#about" class="nav__link" data-i18n="nav.about">О платформе</a>
+        <a href="education.html#eco-pedagog" class="nav__link" data-i18n="nav.pedagog">Эко-педагог</a>
+        <a href="didactic.html" class="nav__link is-active" data-i18n="nav.cartoon">Мультфильм</a>
+        <a href="education.html#games" class="nav__link" data-i18n="nav.games">Игры</a>
+        <a href="education.html#materials" class="nav__link" data-i18n="nav.materials">Материалы</a>
+        <a href="events.html#actions" class="nav__link" data-i18n="nav.actions">Акции</a>
+        <a href="#contacts" class="nav__link" data-i18n="nav.contacts">Контакты</a>
+
+        <!-- Mobile-only mirror of the 5 main menu sections -->
+        <div class="nav__mobile-sections">
+          <div class="nav__mobile-label" data-i18n="subnav.label">Основные разделы</div>
+          <a href="normative.html" class="nav__link nav__link--section"><span class="subnav__num">1</span><span
+              data-i18n="menu.normative">Нормативные документы</span></a>
+          <a href="education.html" class="nav__link nav__link--section"><span class="subnav__num">2</span><span
+              data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</span></a>
+          <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer"
+            class="nav__link nav__link--section"><span class="subnav__num">3</span><span
+              data-i18n="menu.survey">Анкетирование</span></a>
+          <a href="didactic.html" class="nav__link nav__link--section is-active"><span class="subnav__num">4</span><span
+              data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</span></a>
+          <a href="events.html" class="nav__link nav__link--section"><span class="subnav__num">5</span><span
+              data-i18n="menu.events">Мероприятия и фотоматериалы</span></a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria="aria.langSwitch">
+          <button type="button" class="lang-switch__btn" data-lang="kz" aria-pressed="false">KZ</button>
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+        </div>
+        <button type="button" class="icon-btn" id="searchOpenBtn" aria-label="Поиск по платформе" title="Поиск"
+          data-i18n-aria="aria.search" data-i18n-title="aria.searchTitle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false"
+          data-i18n-aria="aria.openMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MAIN MENU BAR: 5 Official Platform Sections -->
+    <div class="header__subnav">
+      <div class="container">
+        <nav class="subnav" id="mainSectionsNav" aria-label="Основные разделы меню" data-i18n-aria="aria.subNav">
+          <a href="normative.html" class="subnav__link">
+            <span class="subnav__num">1</span>
+            <span class="subnav__text" data-i18n="menu.normative">Нормативные документы</span>
+          </a>
+          <a href="education.html" class="subnav__link">
+            <span class="subnav__num">2</span>
+            <span class="subnav__text" data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</span>
+          </a>
+          <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer"
+            class="subnav__link">
+            <span class="subnav__num">3</span>
+            <span class="subnav__text" data-i18n="menu.survey">Анкетирование</span>
+          </a>
+          <a href="didactic.html" class="subnav__link is-active">
+            <span class="subnav__num">4</span>
+            <span class="subnav__text" data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья –
+              Защитники природы»</span>
+          </a>
+          <a href="events.html" class="subnav__link">
+            <span class="subnav__num">5</span>
+            <span class="subnav__text" data-i18n="menu.events">Мероприятия и фотоматериалы</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Навигационная цепочка" data-i18n-aria="aria.breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Главная</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</span>
+        </nav>
+        <div class="page-hero__row">
+          <span class="page-hero__num">4</span>
+          <h1 class="page-hero__title" data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья –
+            Защитники природы»</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: 4. АНИМАЦИОННО-ДИДАКТИЧЕСКОЕ ПОСОБИЕ «ЭКО-ДРУЗЬЯ – ЗАЩИТНИКИ ПРИРОДЫ» -->
+    <section class="section" id="cartoon">
+      <div class="container">
+        <div class="section-card section-card--cartoon">
+          <!-- Collapsible Characters Button & Panel (collapsed by default) -->
+          <div class="cartoon-chars-collapsible" id="cartoon-characters">
+            <div class="cartoon-chars-toggle-wrap">
+              <button type="button" class="cartoon-chars-toggle" id="cartoonCharsToggle" aria-expanded="false"
+                aria-controls="cartoonCharsPanel">
+                <span data-i18n="cartoon.chars.badge">Персонажи мультфильма</span>
+                <svg class="cartoon-chars-toggle__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="cartoon-chars-panel" id="cartoonCharsPanel" hidden>
+              <h2 class="section-title" data-i18n="cartoon.chars.title">Семь героев и их экологическая роль</h2>
+              <p class="section-subtitle" data-i18n="cartoon.chars.subtitle">
+                Главные герои объясняют детям природные явления и экологические проблемы, показывая пример дружбы,
+                заботы и ответственности.
+              </p>
+
+              <div class="cartoon-chars-grid">
+                <div class="cartoon-char-card">
+                  <div class="cartoon-char-card__top">
+                    <span class="cartoon-char-card__num">01</span>
+                    <span class="cartoon-char-card__species" data-i18n="cartoon.char1.species">Сайгак</span>
+                  </div>
+                  <h3 data-i18n="cartoon.char1.name">Арлан</h3>
+                  <p data-i18n="cartoon.char1.role">Лидер, объединяющий друзей</p>
+                </div>
+
+                <div class="cartoon-char-card">
+                  <div class="cartoon-char-card__top">
+                    <span class="cartoon-char-card__num">02</span>
+                    <span class="cartoon-char-card__species" data-i18n="cartoon.char2.species">Лиса</span>
+                  </div>
+                  <h3 data-i18n="cartoon.char2.name">Томирис</h3>
+                  <p data-i18n="cartoon.char2.role">Находит нестандартные решения</p>
+                </div>
+
+                <div class="cartoon-char-card">
+                  <div class="cartoon-char-card__top">
+                    <span class="cartoon-char-card__num">03</span>
+                    <span class="cartoon-char-card__species" data-i18n="cartoon.char3.species">Снежный барс</span>
+                  </div>
+                  <h3 data-i18n="cartoon.char3.name">Арсен</h3>
+                  <p data-i18n="cartoon.char3.role">Мудрый наставник, объясняющий законы природы</p>
+                </div>
+
+                <div class="cartoon-char-card">
+                  <div class="cartoon-char-card__top">
+                    <span class="cartoon-char-card__num">04</span>
+                    <span class="cartoon-char-card__species" data-i18n="cartoon.char4.species">Капля воды</span>
+                  </div>
+                  <h3 data-i18n="cartoon.char4.name">Капелька</h3>
+                  <p data-i18n="cartoon.char4.role">Раскрывает ценность воды</p>
+                </div>
+
+                <div class="cartoon-char-card">
+                  <div class="cartoon-char-card__top">
+                    <span class="cartoon-char-card__num">05</span>
+                    <span class="cartoon-char-card__species" data-i18n="cartoon.char5.species">Дерево саксаул</span>
+                  </div>
+                  <h3 data-i18n="cartoon.char5.name">Саксаул</h3>
+                  <p data-i18n="cartoon.char5.role">Знакомит с ролью растений в закреплении почв</p>
+                </div>
+
+                <div class="cartoon-char-card">
+                  <div class="cartoon-char-card__top">
+                    <span class="cartoon-char-card__num">06</span>
+                    <span class="cartoon-char-card__species" data-i18n="cartoon.char6.species">Песчанка</span>
+                  </div>
+                  <h3 data-i18n="cartoon.char6.name">Шанырак</h3>
+                  <p data-i18n="cartoon.char6.role">Рассказывает о жизни животных пустыни</p>
+                </div>
+
+                <div class="cartoon-char-card cartoon-char-card--accent">
+                  <div class="cartoon-char-card__top">
+                    <span class="cartoon-char-card__num">07</span>
+                    <span class="cartoon-char-card__species" data-i18n="cartoon.char7.species">Экологический
+                      робот</span>
+                  </div>
+                  <h3 data-i18n="cartoon.char7.name">Эконик</h3>
+                  <p data-i18n="cartoon.char7.role">Обучает сортировке и переработке отходов</p>
+                </div>
+              </div>
+
+              <!-- 4 Competence Components -->
+              <div class="cartoon-comp-block">
+                <h3 class="cartoon-comp-block__title" data-i18n="cartoon.comp.title">Четыре компонента экологической
+                  компетентности в каждой серии</h3>
+                <div class="cartoon-comp-grid">
+                  <div class="cartoon-comp-card">
+                    <strong data-i18n="cartoon.comp1.title">Экологическое воспитание</strong>
+                    <p data-i18n="cartoon.comp1.desc">Любовь к природе, забота о животных и растениях.</p>
+                  </div>
+                  <div class="cartoon-comp-card">
+                    <strong data-i18n="cartoon.comp2.title">Экологические знания</strong>
+                    <p data-i18n="cartoon.comp2.desc">Понимание природных явлений и экологических проблем.</p>
+                  </div>
+                  <div class="cartoon-comp-card">
+                    <strong data-i18n="cartoon.comp3.title">Экологическое сознание</strong>
+                    <p data-i18n="cartoon.comp3.desc">Ответственное и бережное отношение к окружающей среде.</p>
+                  </div>
+                  <div class="cartoon-comp-card">
+                    <strong data-i18n="cartoon.comp4.title">Экологическая деятельность</strong>
+                    <p data-i18n="cartoon.comp4.desc">Конкретные практические действия, направленные на охрану природы.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cartoon__showcase">
+            <div class="cartoon__player" role="button" tabindex="0" data-open-modal="cartoonModal"
+              data-cartoon-episode="1" aria-label="Смотреть мультфильм «Эко-друзья – Защитники природы»"
+              data-i18n-aria="cartoon.playerAria">
+              <img src="assets/cartoon-eco-dostar.jpg" data-src-ru="assets/cartoon-eco-dostar.jpg"
+                data-src-kz="assets/cartoon-eco-dostar-kz.jpg" alt="Эко-друзья – Защитники природы"
+                data-i18n-alt="cartoon.posterAlt" class="cartoon__poster" />
+              <div class="cartoon__play-btn" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5.14v14l11-7-11-7z" />
+                </svg>
+              </div>
+            </div>
+
+            <div class="cartoon__features">
+              <div class="cartoon-feat">
+                <span class="cartoon-feat__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                  </svg>
+                </span>
+                <p data-i18n-html="cartoon.feat1">Интересные<br />истории</p>
+              </div>
+
+              <div class="cartoon-feat">
+                <span class="cartoon-feat__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                  </svg>
+                </span>
+                <p data-i18n-html="cartoon.feat2">Важные<br />ценности</p>
+              </div>
+
+              <div class="cartoon-feat">
+                <span class="cartoon-feat__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z" />
+                  </svg>
+                </span>
+                <p data-i18n-html="cartoon.feat3">Яркая<br />анимация</p>
+              </div>
+
+              <div class="cartoon-feat">
+                <span class="cartoon-feat__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M3.6 9h16.8M3.6 15h16.8M12 3a13 13 0 0 0 0 18M12 3a13 13 0 0 1 0 18" />
+                  </svg>
+                </span>
+                <p data-i18n-html="cartoon.feat4">На казахском<br />и русском языках</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cartoon-quick-episodes" role="group" aria-label="Выбор серии">
+            <button type="button" class="cartoon-ep-pill" data-open-modal="cartoonModal" data-cartoon-episode="1"
+              data-i18n="cartoon.modal.ep1Btn">1-серия</button>
+            <button type="button" class="cartoon-ep-pill" data-open-modal="cartoonModal" data-cartoon-episode="2"
+              data-i18n="cartoon.modal.ep2Btn">2-серия</button>
+            <button type="button" class="cartoon-ep-pill" data-open-modal="cartoonModal" data-cartoon-episode="3"
+              data-i18n="cartoon.modal.ep3Btn">3-серия</button>
+          </div>
+
+          <!-- Project Passport & Main Idea (from docx) -->
+          <div class="cartoon-passport">
+            <div class="cartoon-passport__item">
+              <span class="cartoon-passport__label" data-i18n="cartoon.meta.ageLabel">Целевая аудитория</span>
+              <strong data-i18n="cartoon.meta.ageVal">Дети 3–6 лет (дошкольники)</strong>
+            </div>
+            <div class="cartoon-passport__item">
+              <span class="cartoon-passport__label" data-i18n="cartoon.meta.durLabel">Формат и длительность</span>
+              <strong data-i18n="cartoon.meta.durVal">10 серий по 7 минут</strong>
+            </div>
+            <div class="cartoon-passport__item">
+              <span class="cartoon-passport__label" data-i18n="cartoon.meta.genreLabel">Жанр</span>
+              <strong data-i18n="cartoon.meta.genreVal">Приключения, познавательный, эко-сказка</strong>
+            </div>
+            <div class="cartoon-passport__item">
+              <span class="cartoon-passport__label" data-i18n="cartoon.meta.locLabel">Место действия</span>
+              <strong data-i18n="cartoon.meta.locVal">Кызылорда, Аральское море, Сырдарья, Байконур</strong>
+            </div>
+          </div>
+
+          <div class="cartoon-idea-box">
+            <h3 data-i18n="cartoon.idea.title">Основная идея мультфильма</h3>
+            <p data-i18n="cartoon.idea.text">
+              Семь друзей объединяются для защиты природы родного края. В каждой серии они сталкиваются с конкретной
+              экологической проблемой и решают её с помощью знаний, дружбы, находчивости и совместных действий.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER / КОНТАКТЫ -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="brand">
+          <span class="brand__logo" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <rect x="2" y="2" width="32" height="32" rx="9" fill="#18541D" />
+              <path
+                d="M18 8.5C13 8.5 9.5 12.2 9.5 17.5C9.5 22.1 12.6 25.5 17 26.7C17 22.8 19.2 18.8 24.5 15.8C21.2 18.8 19.4 22.5 19.4 27C24.2 26.2 26.8 22.1 26.8 17.2C26.8 12.2 23.2 8.5 18 8.5Z"
+                fill="#E9F5EB" />
+              <path d="M12.8 20.2C15.5 16.8 19.8 14 25 13" stroke="#18541D" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand__text">ECOEDU <strong>HUB</strong></span>
+        </a>
+        <p class="footer__tagline" data-i18n="footer.tagline">
+          Интерактивная цифровая платформа экологического образования. Учимся. Исследуем. Создаём. Сохраняем природу!
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="subnav.label">Основные разделы</h4>
+        <a href="normative.html" data-i18n="menu.normative">Нормативные документы</a>
+        <a href="education.html" data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</a>
+        <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer"
+          data-i18n="menu.survey">Анкетирование</a>
+        <a href="didactic.html" data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники
+          природы»</a>
+        <a href="events.html" data-i18n="menu.events">Мероприятия и фотоматериалы</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.features">Возможности</h4>
+        <a href="index.html#about" data-i18n="nav.about">О платформе</a>
+        <a href="education.html#eco-pedagog" data-i18n="nav.pedagog">Эко-педагог</a>
+        <a href="education.html#games" data-i18n="nav.games">Игры</a>
+        <a href="education.html#materials" data-i18n="nav.materials">Материалы</a>
+        <a href="events.html#actions" data-i18n="nav.actions">Акции</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.contacts">Контакты</h4>
+        <p data-i18n="footer.country">Республика Казахстан</p>
+        <p>Email: <a href="mailto:info@ecoeduhub.kz">info@ecoeduhub.kz</a></p>
+        <p><span data-i18n="footer.telLabel">Тел.:</span> <a href="tel:+77001234567">+7 (700) 123-45-67</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p data-i18n="footer.copyright">© 2026 ECOEDU HUB. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALS -->
+  <!-- Search Modal -->
+  <div class="modal" id="searchModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть"
+        data-i18n-aria="aria.close">✕</button>
+      <h3 data-i18n="modal.search.title">Поиск по платформе</h3>
+      <input type="search" id="searchInput" class="form-input"
+        placeholder="Например: Эко-педагог, игры, мультфильм, материалы..."
+        data-i18n-placeholder="modal.search.placeholder" />
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Cartoon Player Modal -->
+  <div class="modal modal--cinema" id="cartoonModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--cinema">
+      <div class="cartoon-modal__topbar">
+        <h3 id="cartoonModalTitle" data-i18n="cartoon.modal.title">Серия 1: «Потерянные волны Арала»</h3>
+        <button type="button" class="modal__close cartoon-modal__close" data-close-modal aria-label="Закрыть"
+          data-i18n-aria="aria.close">✕</button>
+      </div>
+
+      <div class="cartoon-modal__stage">
+        <video id="cartoonVideo" class="cartoon-modal__video" controls playsinline preload="metadata"
+          poster="assets/cartoon-eco-dostar.jpg"></video>
+      </div>
+
+      <div class="cartoon-modal__bar">
+        <div class="cartoon-modal__episodes" role="group" aria-label="Выбор серии">
+          <button type="button" class="cartoon-ep-pill is-active" data-cartoon-ep="1"
+            data-i18n="cartoon.modal.ep1Btn">Серия 1</button>
+          <button type="button" class="cartoon-ep-pill" data-cartoon-ep="2" data-i18n="cartoon.modal.ep2Btn">Серия 2</button>
+          <button type="button" class="cartoon-ep-pill" data-cartoon-ep="3" data-i18n="cartoon.modal.ep3Btn">Серия 3</button>
+        </div>
+
+        <div class="cartoon-modal__lang-pills">
+          <button type="button" class="btn btn--outline-sm" data-cartoon-lang="kz"
+            data-i18n="cartoon.modal.langKz">Казахская озвучка</button>
+          <button type="button" class="btn btn--primary-sm" data-cartoon-lang="ru"
+            data-i18n="cartoon.modal.langRu">Русская озвучка</button>
+          <button type="button" class="btn btn--outline-sm cartoon-modal__fs-btn" id="cartoonFullscreenBtn"
+            data-i18n="cartoon.modal.fullscreen">⛶ На весь экран</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="modal" id="lightboxModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--lg">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть"
+        data-i18n-aria="aria.close">✕</button>
+      <img id="lightboxImg" src="" alt="" class="lightbox__img" />
+      <p id="lightboxCaption" class="lightbox__caption"></p>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

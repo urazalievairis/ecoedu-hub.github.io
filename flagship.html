@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Флагманские проекты — ECOEDU HUB</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cabinet+Grotesk:wght@700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page-title="page.title.flagship">
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="ECOEDU HUB">
+        <span class="brand__icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" fill="#0E2A1B" />
+            <path d="M12 22V12M12 12L3 7M12 12l9-5" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__title">ECOEDU <strong>HUB</strong></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Главная</a>
+        <a href="mission.html" class="nav__link" data-i18n="nav.mission">Миссия</a>
+        <a href="why.html" class="nav__link" data-i18n="nav.why">Почему ECOEDU HUB?</a>
+        <a href="modules.html" class="nav__link" data-i18n="nav.modules">Направления платформы</a>
+        <a href="flagship.html" class="nav__link is-active" data-i18n="nav.flagship">Флагманские проекты</a>
+        <a href="interactive.html" class="nav__link" data-i18n="nav.interactive">Интерактив и тест</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria="aria.langSwitch">
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru">RU</button>
+          <button type="button" class="lang-switch__btn" data-lang="kz">KZ</button>
+        </div>
+        <a href="interactive.html" class="btn btn--header" data-i18n="nav.cta">
+          Тестирование
+        </a>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" data-i18n-aria="aria.openMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-banner__badge" data-i18n="flagship.badge">ФЛАГМАНСКИЕ РАЗРАБОТКИ</div>
+        <h1 class="page-banner__title" data-i18n="flagship.title">
+          От раннего экологического воспитания к научной и педагогической практике
+        </h1>
+        <p class="page-banner__lead" data-i18n="flagship.desc">
+          Внутри ECOEDU HUB органично соединяются анимационный проект «Эко-друзья – Защитники природы» для дошкольников и авторская программа «Эко-педагог» для преподавателей и студентов.
+        </p>
+      </div>
+    </section>
+
+    <!-- FLAGSHIP PROJECT 1: ЭКО-ДОСТАР -->
+    <section class="section" id="cartoon">
+      <div class="container">
+        <div class="institutional-card">
+          <div class="institutional-card__header">
+            <div>
+              <span class="institutional-card__badge" data-i18n="m2.tag">Анимационный проект</span>
+              <h2 class="institutional-card__title" data-i18n="m2.title">«Эко-друзья – Защитники природы»</h2>
+            </div>
+            <span class="institutional-card__code">PROJ-ANIM-01</span>
+          </div>
+
+          <p class="institutional-card__lead" data-i18n="m2.desc">
+            Обучающий анимационный сериал о защите природы, экологической культуре, сохранении рек, лесов и животных Казахстана.
+          </p>
+
+          <div class="methodology-block">
+            <h3 class="methodology-block__title" data-i18n="flagship.conceptTitle">Педагогическая концепция:</h3>
+            <p data-i18n="flagship.c1Desc">
+              Истории о бережном отношении к водным ресурсам, лесам и животному миру Казахстана с поурочным методическим комплексом для детских садов.
+            </p>
+          </div>
+
+          <!-- Bilingual Cartoon Poster Showcase -->
+          <div class="cartoon-poster">
+            <div class="cartoon-poster__bar">
+              <div>
+                <span class="cartoon-poster__label" data-i18n="poster.label">Официальный постер и герои мультфильма</span>
+              </div>
+              <button type="button" class="cartoon-poster__zoom-btn" data-open-poster data-i18n="poster.zoom">
+                Открыть в полном размере ⤢
+              </button>
+            </div>
+            <button type="button" class="cartoon-poster__frame" data-open-poster aria-label="Открыть плакат мультфильма" data-i18n-aria="poster.openAria">
+              <img
+                class="cartoon-poster__img"
+                src="assets/eco-dostar-poster-ru.jpg"
+                data-src-ru="assets/eco-dostar-poster-ru.jpg"
+                data-src-kz="assets/eco-dostar-poster-kz.jpg"
+                alt="Постер мультфильма «Эко-друзья – Защитники природы»"
+                data-alt-ru="Постер мультфильма «Эко-друзья – Защитники природы»"
+                data-alt-kz="«Эко-достар — Табиғат сақшылары» мультфильмінің плакаты"
+                loading="lazy"
+              />
+              <span class="cartoon-poster__hint" data-i18n="poster.hint">Нажмите на постер для увеличения</span>
+            </button>
+          </div>
+
+          <!-- Series Breakdown Grid -->
+          <div class="series-grid">
+            <div class="series-item">
+              <div class="series-item__tag" data-i18n="showcase.epTag1">Эпизод 01</div>
+              <h4 class="series-item__title" data-i18n="showcase.ep1">Серия 1: Секрет чистой воды и рек</h4>
+              <p class="series-item__text" data-i18n="showcase.ep1Desc">
+                Формирование культуры водосбережения, бережного отношения к источникам питьевой воды и речным экосистемам Казахстана.
+              </p>
+            </div>
+
+            <div class="series-item">
+              <div class="series-item__tag" data-i18n="showcase.epTag2">Эпизод 02</div>
+              <h4 class="series-item__title" data-i18n="showcase.ep2">Серия 2: Вторая жизнь вещей (Сортировка)</h4>
+              <p class="series-item__text" data-i18n="showcase.ep2Desc">
+                Обучение дошкольников базовым принципам раздельного сбора твёрдых бытовых отходов и вторичной переработки.
+              </p>
+            </div>
+
+            <div class="series-item">
+              <div class="series-item__tag" data-i18n="showcase.epTag3">Эпизод 03</div>
+              <h4 class="series-item__title" data-i18n="showcase.ep3">Серия 3: Хранители зелёного леса</h4>
+              <p class="series-item__text" data-i18n="showcase.ep3Desc">
+                Защита лесных массивов, правила пожарной безопасности на природе, сохранение редких видов растений и животных.
+              </p>
+            </div>
+          </div>
+
+          <div class="institutional-card__footer">
+            <button type="button" class="btn btn--primary" id="spotlightCartoonBtn" data-i18n="btn.cartoon">
+              Смотреть описание серий →
+            </button>
+            <a href="interactive.html" class="btn btn--outline" data-i18n="btn.test">
+              Интерактивный тренажёр →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FLAGSHIP PROJECT 2: ЭКО-ПЕДАГОГ -->
+    <section class="section section--light" id="program">
+      <div class="container">
+        <div class="institutional-card institutional-card--accent">
+          <div class="institutional-card__header">
+            <div>
+              <span class="institutional-card__badge" data-i18n="m1.tag">Авторская программа</span>
+              <h2 class="institutional-card__title" data-i18n="pedagog.modalTitle">Авторская программа «Эко-педагог»</h2>
+            </div>
+            <span class="institutional-card__code">SYLL-72H-02</span>
+          </div>
+
+          <p class="institutional-card__lead" data-i18n="m1.desc">
+            Комплексная авторская программа подготовки и методической поддержки педагогов и воспитателей в сфере экологического образования.
+          </p>
+
+          <div class="methodology-block">
+            <h3 class="methodology-block__title" data-i18n="flagship.profileTitle">Академический профиль курса:</h3>
+            <p data-i18n="flagship.c2Desc">
+              Модули повышения экологической компетентности воспитателей, школьных учителей и будущих педагогов (72 академических часа).
+            </p>
+          </div>
+
+          <!-- 4 Program Modules -->
+          <div class="prog-modules-grid">
+            <div class="prog-module-card">
+              <div class="prog-module-card__num" data-i18n="prog.mod1">Модуль I</div>
+              <h4 class="prog-module-card__title" data-i18n="prog.m1Title">Теоретические основы экопедагогики</h4>
+              <p class="prog-module-card__text" data-i18n="prog.m1Desc">
+                Экологическая этика, стандарты устойчивого развития и концептуальные основы непрерывного эко-образования.
+              </p>
+            </div>
+
+            <div class="prog-module-card">
+              <div class="prog-module-card__num" data-i18n="prog.mod2">Модуль II</div>
+              <h4 class="prog-module-card__title" data-i18n="prog.m2Title">Цифровая экодидактика и игровые технологии</h4>
+              <p class="prog-module-card__text" data-i18n="prog.m2Desc">
+                Интеграция цифровых инструментов ECOEDU HUB, геймификация обучения, интерактивные викторины и симуляторы.
+              </p>
+            </div>
+
+            <div class="prog-module-card">
+              <div class="prog-module-card__num" data-i18n="prog.mod3">Модуль III</div>
+              <h4 class="prog-module-card__title" data-i18n="prog.m3Title">Организация исследовательской деятельности</h4>
+              <p class="prog-module-card__text" data-i18n="prog.m3Desc">
+                Методология руководства научными проектами обучающихся, полевые наблюдения, экологический мониторинг.
+              </p>
+            </div>
+
+            <div class="prog-module-card">
+              <div class="prog-module-card__num" data-i18n="prog.mod4">Модуль IV</div>
+              <h4 class="prog-module-card__title" data-i18n="prog.m4Title">Практикум организации природоохранных акций</h4>
+              <p class="prog-module-card__text" data-i18n="prog.m4Desc">
+                Менеджмент локальных экологических инициатив, волонтёрские движения, эко-челленджи и субботники.
+              </p>
+            </div>
+          </div>
+
+          <div class="institutional-card__footer">
+            <button type="button" class="btn btn--primary" id="spotlightProgramBtn" data-i18n="btn.program">
+              Модули программы →
+            </button>
+            <a href="modules.html" class="btn btn--outline" data-i18n="hero.btnPrimary">
+              Все направления платформы →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Universal Modal Dialog -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <span class="modal__spec-badge" id="modalCode" data-i18n="modal.specBadge">СПЕЦИФИКАЦИЯ РАЗДЕЛА</span>
+        <button type="button" class="modal__close" id="modalClose" aria-label="Закрыть" data-i18n-aria="aria.close">✕</button>
+      </div>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand-col">
+        <a href="index.html" class="brand" aria-label="ECOEDU HUB">
+          <span class="brand__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" fill="#0E2A1B" />
+              <path d="M12 22V12M12 12L3 7M12 12l9-5" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand__title">ECOEDU <strong>HUB</strong></span>
+        </a>
+        <p class="footer__lead" data-i18n="footer.official">
+          ECOEDU HUB — единая цифровая образовательная платформа экологических знаний, инноваций и инициатив для нового поколения.
+        </p>
+        <p class="footer__pillars" data-i18n="hero.pillarsInline">
+          Наука • Образование • Цифровые технологии • Экологические инициативы
+        </p>
+      </div>
+
+      <div class="footer__nav-col">
+        <div class="footer__title" data-i18n="footer.navTitle">Навигация</div>
+        <div class="footer__links">
+          <a href="index.html" class="footer__link" data-i18n="nav.home">Главная</a>
+          <a href="mission.html" class="footer__link" data-i18n="nav.mission">Миссия</a>
+          <a href="why.html" class="footer__link" data-i18n="nav.why">Почему ECOEDU HUB?</a>
+          <a href="modules.html" class="footer__link" data-i18n="nav.modules">Направления платформы</a>
+          <a href="flagship.html" class="footer__link" data-i18n="nav.flagship">Флагманские проекты</a>
+          <a href="interactive.html" class="footer__link" data-i18n="nav.interactive">Интерактив и тест</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <div class="footer__slogan" data-i18n="hero.sloganInline">Учимся. Исследуем. Создаём. Сохраняем природу!</div>
+        <div class="footer__copy" data-i18n="footer.copy">
+          © 2026 ECOEDU HUB. Цифровая образовательная платформа диссертационного исследования.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

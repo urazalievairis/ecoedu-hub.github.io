@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Миссия платформы — ECOEDU HUB</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cabinet+Grotesk:wght@700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page-title="page.title.mission">
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="ECOEDU HUB">
+        <span class="brand__icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" fill="#0E2A1B" />
+            <path d="M12 22V12M12 12L3 7M12 12l9-5" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__title">ECOEDU <strong>HUB</strong></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Главная</a>
+        <a href="mission.html" class="nav__link is-active" data-i18n="nav.mission">Миссия</a>
+        <a href="why.html" class="nav__link" data-i18n="nav.why">Почему ECOEDU HUB?</a>
+        <a href="modules.html" class="nav__link" data-i18n="nav.modules">Направления платформы</a>
+        <a href="flagship.html" class="nav__link" data-i18n="nav.flagship">Флагманские проекты</a>
+        <a href="interactive.html" class="nav__link" data-i18n="nav.interactive">Интерактив и тест</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria="aria.langSwitch">
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru">RU</button>
+          <button type="button" class="lang-switch__btn" data-lang="kz">KZ</button>
+        </div>
+        <a href="interactive.html" class="btn btn--header" data-i18n="nav.cta">
+          Тестирование
+        </a>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" data-i18n-aria="aria.openMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-banner__badge" data-i18n="mission.badge">ДИССЕРТАЦИОННОЕ ИССЛЕДОВАНИЕ</div>
+        <h1 class="page-banner__title" data-i18n="mission.title">Миссия платформы</h1>
+        <p class="page-banner__lead" data-i18n="mission.text">
+          Объединение детей дошкольного возраста, обучающихся вузов, педагогов и воспитателей в едином цифровом пространстве для развития экологической грамотности, экологического сознания, культуры и ответственного отношения к природе.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4 TARGET AUDIENCES DETAIL -->
+    <section class="section">
+      <div class="container">
+        <div class="section-badge" data-i18n="mission.levels.badge">ЦЕЛЕВЫЕ ГРУППЫ</div>
+        <h2 class="section-title" data-i18n="mission.levels.title">Четыре уровня непрерывного экологического образования</h2>
+        <p class="section-desc" data-i18n="mission.levels.desc">
+          Платформа выстраивает бесшовную преемственность от первого знакомства с живой природой до профессиональной научно-педагогической деятельности:
+        </p>
+
+        <div class="audience-grid">
+          <!-- Level 1: Preschool -->
+          <div class="audience-card">
+            <div class="audience-card__code" data-i18n="mission.lvl1.code">УРОВЕНЬ I</div>
+            <h3 data-i18n="aud.1.title">Дети дошкольного возраста</h3>
+            <p data-i18n="aud.1.desc">
+              Игровое знакомство с природой, обучающие мультфильмы и формирование первых осознанных экологических привычек.
+            </p>
+            <div class="audience-card__footer">
+              <a href="flagship.html#cartoon" class="link-forward" data-i18n="hero.btnSecondary">Проект «Эко-друзья» →</a>
+            </div>
+          </div>
+
+          <!-- Level 2: Higher Ed -->
+          <div class="audience-card">
+            <div class="audience-card__code" data-i18n="mission.lvl2.code">УРОВЕНЬ II</div>
+            <h3 data-i18n="aud.2.title">Обучающиеся вузов</h3>
+            <p data-i18n="aud.2.desc">
+              Научные исследования, цифровые эко-проекты, экологический мониторинг, волонтёрство и реализация природоохранных инициатив.
+            </p>
+            <div class="audience-card__footer">
+              <a href="modules.html" class="link-forward" data-i18n="m4.title">Научные проекты →</a>
+            </div>
+          </div>
+
+          <!-- Level 3: Teachers -->
+          <div class="audience-card">
+            <div class="audience-card__code" data-i18n="mission.lvl3.code">УРОВЕНЬ III</div>
+            <h3 data-i18n="aud.3.title">Педагоги</h3>
+            <p data-i18n="aud.3.desc">
+              Авторские методики, готовые сценарии уроков, факультативные курсы и профессиональный обмен опытом в едином цифровом сообществе.
+            </p>
+            <div class="audience-card__footer">
+              <a href="flagship.html#program" class="link-forward" data-i18n="m1.title">Программа «Эко-педагог» →</a>
+            </div>
+          </div>
+
+          <!-- Level 4: Educators -->
+          <div class="audience-card">
+            <div class="audience-card__code" data-i18n="mission.lvl4.code">УРОВЕНЬ IV</div>
+            <h3 data-i18n="aud.4.title">Воспитатели</h3>
+            <p data-i18n="aud.4.desc">
+              Интерактивные пособия, картотеки наблюдений, дидактические игры и методические комплекты для системной работы с малышами.
+            </p>
+            <div class="audience-card__footer">
+              <a href="modules.html" class="link-forward" data-i18n="m5.title">Методические материалы →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="page-cta-box">
+          <h3 data-i18n="mission.cta.title">Хотите изучить ключевые разделы платформы?</h3>
+          <p data-i18n="mission.cta.desc">Ознакомьтесь со структурой 6 функциональных модулей или концепцией названия ECOEDU HUB.</p>
+          <div class="cta-actions">
+            <a href="why.html" class="btn btn--secondary" data-i18n="mission.cta.btnWhy">Концепция названия</a>
+            <a href="modules.html" class="btn btn--primary" data-i18n="mission.cta.btnMod">Направления платформы</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Universal Modal Dialog -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <span class="modal__spec-badge" id="modalCode" data-i18n="modal.specBadge">СПЕЦИФИКАЦИЯ РАЗДЕЛА</span>
+        <button type="button" class="modal__close" id="modalClose" aria-label="Закрыть" data-i18n-aria="aria.close">✕</button>
+      </div>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand-col">
+        <a href="index.html" class="brand" aria-label="ECOEDU HUB">
+          <span class="brand__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" fill="#0E2A1B" />
+              <path d="M12 22V12M12 12L3 7M12 12l9-5" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand__title">ECOEDU <strong>HUB</strong></span>
+        </a>
+        <p class="footer__lead" data-i18n="footer.official">
+          ECOEDU HUB — единая цифровая образовательная платформа экологических знаний, инноваций и инициатив для нового поколения.
+        </p>
+        <p class="footer__pillars" data-i18n="hero.pillarsInline">
+          Наука • Образование • Цифровые технологии • Экологические инициативы
+        </p>
+      </div>
+
+      <div class="footer__nav-col">
+        <div class="footer__title" data-i18n="footer.navTitle">Навигация</div>
+        <div class="footer__links">
+          <a href="index.html" class="footer__link" data-i18n="nav.home">Главная</a>
+          <a href="mission.html" class="footer__link" data-i18n="nav.mission">Миссия</a>
+          <a href="why.html" class="footer__link" data-i18n="nav.why">Почему ECOEDU HUB?</a>
+          <a href="modules.html" class="footer__link" data-i18n="nav.modules">Направления платформы</a>
+          <a href="flagship.html" class="footer__link" data-i18n="nav.flagship">Флагманские проекты</a>
+          <a href="interactive.html" class="footer__link" data-i18n="nav.interactive">Интерактив и тест</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <div class="footer__slogan" data-i18n="hero.sloganInline">Учимся. Исследуем. Создаём. Сохраняем природу!</div>
+        <div class="footer__copy" data-i18n="footer.copy">
+          © 2026 ECOEDU HUB. Цифровая образовательная платформа диссертационного исследования.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

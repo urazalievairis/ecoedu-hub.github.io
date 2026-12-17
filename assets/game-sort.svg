@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8ECFF"/>
+      <stop offset="100%" stop-color="#EFF9FF"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6CCB5F"/>
+      <stop offset="100%" stop-color="#3E9A3F"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#sky)"/>
+  <circle cx="335" cy="54" r="28" fill="#FFE074"/>
+  <circle cx="335" cy="54" r="38" fill="#FFE074" opacity="0.28"/>
+  <ellipse cx="90" cy="60" rx="34" ry="14" fill="#fff" opacity="0.9"/>
+  <ellipse cx="115" cy="54" rx="22" ry="12" fill="#fff" opacity="0.9"/>
+  <ellipse cx="245" cy="72" rx="28" ry="11" fill="#fff" opacity="0.85"/>
+  <!-- Soft bushes -->
+  <circle cx="48" cy="195" r="46" fill="#52AE54"/>
+  <circle cx="355" cy="195" r="52" fill="#4CA44E"/>
+  <circle cx="310" cy="205" r="38" fill="#63BD60"/>
+  <!-- Meadow -->
+  <ellipse cx="200" cy="285" rx="250" ry="95" fill="url(#grass)"/>
+  <!-- Shadow -->
+  <ellipse cx="200" cy="252" rx="135" ry="14" fill="#2B722D" opacity="0.28"/>
+
+  <!-- Green Bin -->
+  <g transform="translate(80,120)">
+    <rect x="6" y="18" width="66" height="106" rx="10" fill="#2E8B3C"/>
+    <rect x="12" y="24" width="54" height="94" rx="6" fill="#3CA44B"/>
+    <rect x="0" y="6" width="78" height="18" rx="7" fill="#236E2F"/>
+    <rect x="24" y="0" width="30" height="8" rx="4" fill="#1B5A25"/>
+    <circle cx="39" cy="70" r="18" fill="#E8F8EA"/>
+    <path d="M39 58l6 10h-4v8h-4v-8h-4l6-10z" fill="#2E8B3C"/>
+  </g>
+
+  <!-- Blue Bin -->
+  <g transform="translate(161,114)">
+    <rect x="6" y="18" width="66" height="112" rx="10" fill="#1F73B7"/>
+    <rect x="12" y="24" width="54" height="100" rx="6" fill="#2D8CD8"/>
+    <rect x="0" y="6" width="78" height="18" rx="7" fill="#185C94"/>
+    <rect x="24" y="0" width="30" height="8" rx="4" fill="#124774"/>
+    <circle cx="39" cy="72" r="18" fill="#E6F4FF"/>
+    <path d="M31 74c0-5 3.6-9 8-9s8 4 8 9M39 65v14M33 73h12" stroke="#1F73B7" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- Yellow Bin -->
+  <g transform="translate(242,120)">
+    <rect x="6" y="18" width="66" height="106" rx="10" fill="#E2A416"/>
+    <rect x="12" y="24" width="54" height="94" rx="6" fill="#F5BD2E"/>
+    <rect x="0" y="6" width="78" height="18" rx="7" fill="#C78A0E"/>
+    <rect x="24" y="0" width="30" height="8" rx="4" fill="#9E6C09"/>
+    <circle cx="39" cy="70" r="18" fill="#FFF8E1"/>
+    <path d="M39 59c4 4 6 8 6 11a6 6 0 1 1-12 0c0-3 2-7 6-11z" fill="#E2A416"/>
+  </g>
+</svg>

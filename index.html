@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECOEDU HUB — Интерактивная цифровая платформа экологического образования</title>
+  <meta name="description"
+    content="ECOEDU HUB — единая цифровая образовательная платформа экологических знаний, инноваций и инициатив для нового поколения." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-page-title="page.title.index">
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="ECOEDU HUB">
+        <span class="brand__logo" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect x="2" y="2" width="32" height="32" rx="9" fill="#18541D" />
+            <path
+              d="M18 8.5C13 8.5 9.5 12.2 9.5 17.5C9.5 22.1 12.6 25.5 17 26.7C17 22.8 19.2 18.8 24.5 15.8C21.2 18.8 19.4 22.5 19.4 27C24.2 26.2 26.8 22.1 26.8 17.2C26.8 12.2 23.2 8.5 18 8.5Z"
+              fill="#E9F5EB" />
+            <path d="M12.8 20.2C15.5 16.8 19.8 14 25 13" stroke="#18541D" stroke-width="1.7" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__text">ECOEDU <strong>HUB</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация" data-i18n-aria="aria.mainNav">
+        <a href="index.html" class="nav__link is-active" data-i18n="nav.home">Главная</a>
+        <a href="index.html#about" class="nav__link" data-i18n="nav.about">О платформе</a>
+        <a href="education.html#eco-pedagog" class="nav__link" data-i18n="nav.pedagog">Эко-педагог</a>
+        <a href="didactic.html" class="nav__link" data-i18n="nav.cartoon">Мультфильм</a>
+        <a href="education.html#games" class="nav__link" data-i18n="nav.games">Игры</a>
+        <a href="education.html#materials" class="nav__link" data-i18n="nav.materials">Материалы</a>
+        <a href="events.html#actions" class="nav__link" data-i18n="nav.actions">Акции</a>
+        <a href="#contacts" class="nav__link" data-i18n="nav.contacts">Контакты</a>
+
+        <!-- Mobile-only mirror of the 5 main menu sections -->
+        <div class="nav__mobile-sections">
+          <div class="nav__mobile-label" data-i18n="subnav.label">Основные разделы</div>
+          <a href="normative.html" class="nav__link nav__link--section"><span class="subnav__num">1</span><span
+              data-i18n="menu.normative">Нормативные документы</span></a>
+          <a href="education.html" class="nav__link nav__link--section"><span class="subnav__num">2</span><span
+              data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</span></a>
+          <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer"
+            class="nav__link nav__link--section"><span class="subnav__num">3</span><span
+              data-i18n="menu.survey">Анкетирование</span></a>
+          <a href="didactic.html" class="nav__link nav__link--section"><span class="subnav__num">4</span><span
+              data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</span></a>
+          <a href="events.html" class="nav__link nav__link--section"><span class="subnav__num">5</span><span
+              data-i18n="menu.events">Мероприятия и фотоматериалы</span></a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria="aria.langSwitch">
+          <button type="button" class="lang-switch__btn" data-lang="kz" aria-pressed="false">KZ</button>
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+        </div>
+        <button type="button" class="icon-btn" id="searchOpenBtn" aria-label="Поиск по платформе" title="Поиск"
+          data-i18n-aria="aria.search" data-i18n-title="aria.searchTitle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false"
+          data-i18n-aria="aria.openMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MAIN MENU BAR: 5 Official Platform Sections -->
+    <div class="header__subnav">
+      <div class="container">
+        <nav class="subnav" id="mainSectionsNav" aria-label="Основные разделы меню" data-i18n-aria="aria.subNav">
+          <a href="normative.html" class="subnav__link">
+            <span class="subnav__num">1</span>
+            <span class="subnav__text" data-i18n="menu.normative">Нормативные документы</span>
+          </a>
+          <a href="education.html" class="subnav__link">
+            <span class="subnav__num">2</span>
+            <span class="subnav__text" data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</span>
+          </a>
+          <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer"
+            class="subnav__link">
+            <span class="subnav__num">3</span>
+            <span class="subnav__text" data-i18n="menu.survey">Анкетирование</span>
+          </a>
+          <a href="didactic.html" class="subnav__link">
+            <span class="subnav__num">4</span>
+            <span class="subnav__text" data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья –
+              Защитники природы»</span>
+          </a>
+          <a href="events.html" class="subnav__link">
+            <span class="subnav__num">5</span>
+            <span class="subnav__text" data-i18n="menu.events">Мероприятия и фотоматериалы</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__banner">
+        <div class="hero__bg">
+          <img src="assets/hero-sprout.jpg" alt="Росток экологического образования" data-i18n-alt="hero.imgAlt"
+            class="hero__bg-img" />
+          <div class="hero__bg-fade"></div>
+        </div>
+
+        <!-- Floating translucent eco-icons on right side of hero -->
+        <div class="hero__orbit-icons" aria-hidden="true">
+          <div class="orbit-badge orbit-badge--1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5" />
+              <path d="M11 19h8.2a1.8 1.8 0 0 0 1.55-.89 1.78 1.78 0 0 0 0-1.78l-1.5-2.6" />
+              <path d="m14 16-3 3 3 3" />
+              <path d="M8.293 13.596 7.196 9.5 3.1 10.598" />
+              <path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843" />
+              <path d="m13.378 9.633 4.096 1.098 1.097-4.096" />
+            </svg>
+          </div>
+          <div class="orbit-badge orbit-badge--2">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3.6 9h16.8M3.6 15h16.8" />
+              <path d="M12 3a14 14 0 0 0 0 18M12 3a14 14 0 0 1 0 18" />
+            </svg>
+          </div>
+          <div class="orbit-badge orbit-badge--3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 3c2.5 3 2.5 15 0 18M3 12h18" />
+            </svg>
+          </div>
+          <div class="orbit-badge orbit-badge--4">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+            </svg>
+          </div>
+          <div class="orbit-badge orbit-badge--5">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+            </svg>
+          </div>
+          <div class="orbit-badge orbit-badge--6">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="3" />
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="container hero__content">
+          <div class="hero__text">
+            <h1 class="hero__title">ECOEDU <span>HUB</span></h1>
+            <p class="hero__subtitle" data-i18n-html="hero.subtitle">Интерактивная цифровая
+              платформа<br />экологического образования</p>
+            <p class="hero__pillars" data-i18n-html="hero.pillars">Наука • Образование • Цифровые технологии
+              •<br />Экологические инициативы</p>
+            <p class="hero__slogan" data-i18n-html="hero.slogan">Учимся. Исследуем. Создаём.<br />Сохраняем природу!</p>
+            <div class="hero__cta">
+              <a href="#about" class="btn btn--primary" data-i18n="nav.about">О платформе</a>
+              <a href="#contacts" class="btn btn--outline" data-i18n="nav.contacts">Контакты</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating 4-item Feature Bar -->
+      <div class="container">
+        <div class="feature-strip">
+          <div class="feature-strip__item">
+            <div class="circle-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="feature.1.title">Для всех возрастов</h3>
+              <p data-i18n="feature.1.desc">Дошкольники, школьники, студенты, педагоги, воспитатели</p>
+            </div>
+          </div>
+
+          <div class="feature-strip__item">
+            <div class="circle-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="feature.2.title">Единое сообщество</h3>
+              <p data-i18n="feature.2.desc">Объединяем людей, знания, проекты и ресурсы</p>
+            </div>
+          </div>
+
+          <div class="feature-strip__item">
+            <div class="circle-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+                <path d="M8 7h8M8 11h6" />
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="feature.3.title">Более 1000+</h3>
+              <p data-i18n="feature.3.desc">Материалов, разработок и методических ресурсов</p>
+            </div>
+          </div>
+
+          <div class="feature-strip__item">
+            <div class="circle-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="feature.4.title">Акции и инициативы</h3>
+              <p data-i18n="feature.4.desc">Участвуйте в экологических акциях и проектах вместе с нами</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- What you'll find on the platform (5 Cards) -->
+      <div class="container discover">
+        <h2 class="section-title section-title--center" data-i18n="discover.title">Что вы найдёте на платформе</h2>
+        <div class="discover__grid">
+          <a href="education.html#eco-pedagog" class="discover-card">
+            <div class="discover-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" fill="currentColor" fill-opacity="0.1" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <h3 data-i18n="discover.1.title">Эко-педагог</h3>
+            <p data-i18n="discover.1.desc">Авторская программа экологического воспитания</p>
+          </a>
+
+          <a href="didactic.html" class="discover-card">
+            <div class="discover-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="3" fill="currentColor" fill-opacity="0.08" />
+                <polygon points="10 9 16 12 10 15 10 9" fill="currentColor" />
+              </svg>
+            </div>
+            <h3 data-i18n-html="discover.2.title">Эко-друзья<br />Защитники природы</h3>
+            <p data-i18n="discover.2.desc">Анимационно-дидактическое пособие для детей</p>
+          </a>
+
+          <a href="education.html#games" class="discover-card">
+            <div class="discover-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="2" y="6" width="20" height="12" rx="4" fill="currentColor" fill-opacity="0.08" />
+                <path d="M6 12h4M8 10v4" />
+                <circle cx="15" cy="11" r="1" fill="currentColor" />
+                <circle cx="17.5" cy="13" r="1" fill="currentColor" />
+              </svg>
+            </div>
+            <h3 data-i18n="discover.3.title">Интерактивные игры</h3>
+            <p data-i18n="discover.3.desc">Учись играя, развивайся весело</p>
+          </a>
+
+          <a href="education.html#materials" class="discover-card">
+            <div class="discover-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z" fill="currentColor" fill-opacity="0.08" />
+                <path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z" fill="currentColor" fill-opacity="0.08" />
+              </svg>
+            </div>
+            <h3 data-i18n="discover.4.title">Методические материалы</h3>
+            <p data-i18n="discover.4.desc">Для педагогов и воспитателей</p>
+          </a>
+
+          <a href="events.html" class="discover-card">
+            <div class="discover-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.08" />
+                <path d="M3.6 9h16.8M3.6 15h16.8" />
+                <path d="M12 3a13.5 13.5 0 0 0 0 18M12 3a13.5 13.5 0 0 1 0 18" />
+              </svg>
+            </div>
+            <h3 data-i18n="discover.5.title">Мероприятия и акции</h3>
+            <p data-i18n="discover.5.desc">Будь активным. Меняй мир к лучшему!</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: О ПЛАТФОРМЕ -->
+    <section class="about" id="about">
+      <div class="about__top">
+        <div class="container about__grid">
+          <div class="about__left">
+            <h2 class="section-title section-title--leaf">
+              <span data-i18n="about.title">О платформе</span>
+              <svg class="inline-leaf" viewBox="0 0 24 24" fill="none">
+                <path d="M12 21c0-6 3-11 9-14-3 6-2 11-9 14Z" fill="#2E7D32" />
+                <path d="M12 21c0-5-2-9-7-11 1 5 2 9 7 11Z" fill="#66BB6A" />
+              </svg>
+            </h2>
+
+            <p class="about__lead" data-i18n-html="about.lead">
+              <strong>ECOEDU HUB</strong> — единая цифровая образовательная платформа экологических знаний, инноваций и
+              инициатив для нового поколения.
+            </p>
+            <p class="about__desc" data-i18n="about.desc">
+              Мы объединяем детей дошкольного возраста, обучающихся вузов, педагогов и воспитателей в едином цифровом
+              пространстве для развития экологической грамотности, экологического сознания, культуры и ответственного
+              отношения к природе.
+            </p>
+
+            <div class="about__pillars">
+              <div class="pillar-item">
+                <div class="pillar-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                    <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                  </svg>
+                </div>
+                <h3 data-i18n="about.pillar1.title">Наша миссия</h3>
+                <p data-i18n="about.pillar1.desc">Формируем экологическое сознание и культуру бережного отношения к
+                  природе.</p>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <h3 data-i18n="about.pillar2.title">Наши ценности</h3>
+                <p data-i18n="about.pillar2.desc">Наука, образование, сотрудничество, инновации, устойчивое развитие.
+                </p>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9" />
+                    <circle cx="12" cy="12" r="5" />
+                    <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+                  </svg>
+                </div>
+                <h3 data-i18n="about.pillar3.title">Наша цель</h3>
+                <p data-i18n="about.pillar3.desc">Создать будущее, в котором человек живёт в гармонии с природой.</p>
+              </div>
+
+              <div class="pillar-item">
+                <div class="pillar-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="3" />
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </div>
+                <h3 data-i18n="about.pillar4.title">Наша аудитория</h3>
+                <p data-i18n="about.pillar4.desc">Дошкольники, школьники, студенты, педагоги, воспитатели и все, кому
+                  небезразлична природа.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__visual">
+            <img src="assets/about-earth-hand.jpg" alt="Бережное отношение к планете" data-i18n-alt="about.imgAlt" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Platform Helps Band -->
+      <div class="helps-band">
+        <div class="container">
+          <h3 class="helps-band__title" data-i18n="helps.title">Платформа помогает</h3>
+          <div class="helps-band__grid">
+            <div class="helps-item">
+              <div class="helps-item__icon">
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M6 10h10a4 4 0 0 1 4 4v18a3 3 0 0 0-3-3H6V10Z" />
+                  <path d="M34 10H24a4 4 0 0 0-4 4v18a3 3 0 0 1 3-3h11V10Z" />
+                  <path d="M11 16h5M24 16h5" />
+                </svg>
+              </div>
+              <p data-i18n-html="helps.1">Получить знания<br />о природе и экологии</p>
+            </div>
+
+            <div class="helps-item">
+              <div class="helps-item__icon">
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M15 28h10M16 32h8" />
+                  <path d="M20 7a9 9 0 0 0-5.5 16.1c1 .8 1.5 2 1.5 3.4h8c0-1.4.5-2.6 1.5-3.4A9 9 0 0 0 20 7Z" />
+                  <path d="M20 13v6M17 16l3-3 3 3" />
+                </svg>
+              </div>
+              <p data-i18n-html="helps.2">Развивать навыки<br />и экологическое мышление</p>
+            </div>
+
+            <div class="helps-item">
+              <div class="helps-item__icon">
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M9 31h22" />
+                  <path d="M13 31V21M20 31V15M27 31V18" />
+                  <circle cx="20" cy="10" r="3" />
+                  <path d="M11 14l9-4 9 4" />
+                </svg>
+              </div>
+              <p data-i18n-html="helps.3">Участвовать в проектах<br />и исследованиях</p>
+            </div>
+
+            <div class="helps-item">
+              <div class="helps-item__icon">
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="14" cy="16" r="4" />
+                  <circle cx="26" cy="16" r="4" />
+                  <path d="M8 29c0-3.5 2.7-6 6-6s6 2.5 6 6" />
+                  <path d="M20 29c0-3.5 2.7-6 6-6s6 2.5 6 6" />
+                  <path d="M17 9h6l-1.5 3h-3L17 9Z" />
+                </svg>
+              </div>
+              <p data-i18n-html="helps.4">Делиться идеями<br />и опытом</p>
+            </div>
+
+            <div class="helps-item">
+              <div class="helps-item__icon">
+                <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="20" cy="18" r="10" />
+                  <path d="M10.5 18h19M20 8a14 14 0 0 0 0 20M20 8a14 14 0 0 1 0 20" />
+                  <path d="M12 31c2.5 1.8 5.5 2.5 8 2.5s5.5-.7 8-2.5" />
+                </svg>
+              </div>
+              <p data-i18n-html="helps.5">Делать мир чище<br />и лучше вместе</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER / КОНТАКТЫ -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="brand">
+          <span class="brand__logo" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <rect x="2" y="2" width="32" height="32" rx="9" fill="#18541D" />
+              <path
+                d="M18 8.5C13 8.5 9.5 12.2 9.5 17.5C9.5 22.1 12.6 25.5 17 26.7C17 22.8 19.2 18.8 24.5 15.8C21.2 18.8 19.4 22.5 19.4 27C24.2 26.2 26.8 22.1 26.8 17.2C26.8 12.2 23.2 8.5 18 8.5Z"
+                fill="#E9F5EB" />
+              <path d="M12.8 20.2C15.5 16.8 19.8 14 25 13" stroke="#18541D" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand__text">ECOEDU <strong>HUB</strong></span>
+        </a>
+        <p class="footer__tagline" data-i18n="footer.tagline">
+          Интерактивная цифровая платформа экологического образования. Учимся. Исследуем. Создаём. Сохраняем природу!
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="subnav.label">Основные разделы</h4>
+        <a href="normative.html" data-i18n="menu.normative">Нормативные документы</a>
+        <a href="education.html" data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</a>
+        <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer"
+          data-i18n="menu.survey">Анкетирование</a>
+        <a href="didactic.html" data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники
+          природы»</a>
+        <a href="events.html" data-i18n="menu.events">Мероприятия и фотоматериалы</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.features">Возможности</h4>
+        <a href="index.html#about" data-i18n="nav.about">О платформе</a>
+        <a href="education.html#eco-pedagog" data-i18n="nav.pedagog">Эко-педагог</a>
+        <a href="education.html#games" data-i18n="nav.games">Игры</a>
+        <a href="education.html#materials" data-i18n="nav.materials">Материалы</a>
+        <a href="events.html#actions" data-i18n="nav.actions">Акции</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.contacts">Контакты</h4>
+        <p data-i18n="footer.country">Республика Казахстан</p>
+        <p>Email: <a href="mailto:info@ecoeduhub.kz">info@ecoeduhub.kz</a></p>
+        <p><span data-i18n="footer.telLabel">Тел.:</span> <a href="tel:+77001234567">+7 (700) 123-45-67</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p data-i18n="footer.copyright">© 2026 ECOEDU HUB. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALS -->
+  <!-- Search Modal -->
+  <div class="modal" id="searchModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть"
+        data-i18n-aria="aria.close">✕</button>
+      <h3 data-i18n="modal.search.title">Поиск по платформе</h3>
+      <input type="search" id="searchInput" class="form-input"
+        placeholder="Например: Эко-педагог, игры, мультфильм, материалы..."
+        data-i18n-placeholder="modal.search.placeholder" />
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

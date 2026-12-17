@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="qsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8FD3F4"/>
+      <stop offset="100%" stop-color="#E6F7FF"/>
+    </linearGradient>
+    <linearGradient id="qriver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5AC8FA"/>
+      <stop offset="100%" stop-color="#1976D2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#qsky)"/>
+  <circle cx="200" cy="72" r="28" fill="#FFF176"/>
+  <circle cx="200" cy="72" r="42" fill="#FFF176" opacity="0.28"/>
+  <!-- Mountains -->
+  <polygon points="0,190 95,88 195,190" fill="#5D9C78"/>
+  <polygon points="145,190 255,74 370,190" fill="#4A8865"/>
+  <polygon points="255,74 234,100 254,96 272,102" fill="#FFFFFF" opacity="0.85"/>
+  <polygon points="95,88 78,110 96,106 112,112" fill="#FFFFFF" opacity="0.8"/>
+  <!-- Green valley hills -->
+  <path d="M0 175 Q110 140 205 182 T400 165 L400 300 L0 300 Z" fill="#4CAF50"/>
+  <path d="M0 212 Q125 180 240 220 T400 205 L400 300 L0 300 Z" fill="#388E3C"/>
+  <!-- Winding quest trail / river -->
+  <path d="M198 175 C225 198 135 220 190 255 C220 274 260 286 280 300 L125 300 C115 270 155 245 145 222 C136 200 178 188 198 175 Z" fill="url(#qriver)"/>
+  <!-- Pine trees -->
+  <g fill="#1B5E20">
+    <polygon points="48,150 28,205 68,205"/>
+    <polygon points="88,162 70,214 106,214"/>
+    <polygon points="348,148 326,208 370,208"/>
+    <polygon points="312,165 294,218 330,218"/>
+  </g>
+  <!-- Compass / Map pin badge -->
+  <g transform="translate(178,118)">
+    <path d="M22 0C10 0 0 10 0 22c0 16 22 34 22 34s22-18 22-34C44 10 34 0 22 0z" fill="#1F6B24" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="22" cy="21" r="8" fill="#FFFFFF"/>
+  </g>
+</svg>

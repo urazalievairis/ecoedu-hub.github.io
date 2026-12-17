@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440">
+  <defs>
+    <linearGradient id="labbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF7EE"/>
+      <stop offset="100%" stop-color="#DCEEE0"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E7EFE9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="440" fill="url(#labbg)"/>
+  <!-- Sunlit window -->
+  <rect x="28" y="24" width="210" height="230" rx="14" fill="#F9FDFA" stroke="#CBE2CE" stroke-width="3"/>
+  <line x1="133" y1="24" x2="133" y2="254" stroke="#CBE2CE" stroke-width="3"/>
+  <line x1="28" y1="139" x2="238" y2="139" stroke="#CBE2CE" stroke-width="3"/>
+  <!-- Soft greenery outside window -->
+  <circle cx="76" cy="200" r="40" fill="#A5D6A7" opacity="0.55"/>
+  <circle cx="176" cy="186" r="48" fill="#81C784" opacity="0.5"/>
+
+  <!-- Shelf with lab plants -->
+  <rect x="355" y="96" width="205" height="10" rx="5" fill="#BBD6BF"/>
+  <rect x="382" y="64" width="28" height="32" rx="4" fill="#D7CCC8"/>
+  <path d="M396 64c-10-16-4-28 6-30 6 12 4 22-6 30z" fill="#43A047"/>
+  <path d="M396 64c12-14 20-10 22-2-8 8-14 8-22 2z" fill="#66BB6A"/>
+  <rect x="444" y="54" width="16" height="42" rx="6" fill="#E3F2FD" stroke="#64B5F6" stroke-width="2"/>
+  <rect x="472" y="60" width="16" height="36" rx="6" fill="#E8F5E9" stroke="#66BB6A" stroke-width="2"/>
+
+  <!-- Researcher in white lab coat -->
+  <g transform="translate(268,94)">
+    <!-- Hair -->
+    <circle cx="110" cy="64" r="44" fill="#3E2723"/>
+    <ellipse cx="144" cy="96" rx="18" ry="34" fill="#3E2723"/>
+    <!-- Face -->
+    <circle cx="104" cy="68" r="34" fill="#F7C9A5"/>
+    <path d="M74 58c8-18 46-22 60-2-10-4-38-6-60 2z" fill="#3E2723"/>
+    <circle cx="92" cy="66" r="3.4" fill="#1E293B"/>
+    <circle cx="114" cy="66" r="3.4" fill="#1E293B"/>
+    <path d="M95 81c5 5 13 5 18 0" stroke="#A65E46" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <!-- Lab coat -->
+    <path d="M44 218 L66 116 C74 106 134 106 146 118 L174 218 Z" fill="#FFFFFF" stroke="#D5E3D8" stroke-width="2"/>
+    <path d="M88 112 L104 148 L120 112 Z" fill="#2E7D32"/>
+    <!-- Arm reaching to sprout -->
+    <path d="M70 138 L22 184 L42 204 L88 164 Z" fill="#FFFFFF" stroke="#D5E3D8" stroke-width="2"/>
+    <circle cx="24" cy="192" r="12" fill="#F7C9A5"/>
+  </g>
+
+  <!-- Lab bench -->
+  <rect x="0" y="308" width="600" height="132" fill="url(#desk)"/>
+  <line x1="0" y1="308" x2="600" y2="308" stroke="#C8DFCC" stroke-width="3"/>
+
+  <!-- Glass flask with healthy green sprout -->
+  <g transform="translate(148,200)">
+    <path d="M44 0h28v32l34 64a14 14 0 0 1-12 20H22a14 14 0 0 1-12-20l34-64V0z" fill="#FFFFFF" fill-opacity="0.72" stroke="#60A570" stroke-width="3"/>
+    <path d="M26 84h64l10 18a8 8 0 0 1-7 12H23a8 8 0 0 1-7-12l10-18z" fill="#B9F6CA" opacity="0.7"/>
+    <!-- Sprout inside -->
+    <path d="M58 96 V22" stroke="#2E7D32" stroke-width="4" stroke-linecap="round"/>
+    <path d="M58 46 C36 30 22 34 22 48 C36 56 48 54 58 46 Z" fill="#43A047"/>
+    <path d="M58 38 C80 22 94 26 94 40 C80 48 68 46 58 38 Z" fill="#66BB6A"/>
+  </g>
+
+  <!-- Microscope on left -->
+  <g transform="translate(46,204)">
+    <rect x="14" y="102" width="68" height="12" rx="6" fill="#236B28"/>
+    <path d="M48 102 V68 C48 48 66 40 72 24" stroke="#2E7D32" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <rect x="52" y="10" width="16" height="44" rx="4" transform="rotate(24 60 32)" fill="#455A64"/>
+    <rect x="24" y="74" width="44" height="6" rx="3" fill="#455A64"/>
+  </g>
+
+  <!-- Notebook & tablet on right -->
+  <rect x="440" y="330" width="112" height="68" rx="10" fill="#FFFFFF" stroke="#C5DEC8" stroke-width="2"/>
+  <path d="M458 350h50M458 364h72M458 378h40" stroke="#66BB6A" stroke-width="3" stroke-linecap="round"/>
+</svg>

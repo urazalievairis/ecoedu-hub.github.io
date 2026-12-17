@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Интерактив и тест — ECOEDU HUB</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cabinet+Grotesk:wght@700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page-title="page.title.interactive">
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="ECOEDU HUB">
+        <span class="brand__icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" fill="#0E2A1B" />
+            <path d="M12 22V12M12 12L3 7M12 12l9-5" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__title">ECOEDU <strong>HUB</strong></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Главная</a>
+        <a href="mission.html" class="nav__link" data-i18n="nav.mission">Миссия</a>
+        <a href="why.html" class="nav__link" data-i18n="nav.why">Почему ECOEDU HUB?</a>
+        <a href="modules.html" class="nav__link" data-i18n="nav.modules">Направления платформы</a>
+        <a href="flagship.html" class="nav__link" data-i18n="nav.flagship">Флагманские проекты</a>
+        <a href="interactive.html" class="nav__link is-active" data-i18n="nav.interactive">Интерактив и тест</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria="aria.langSwitch">
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru">RU</button>
+          <button type="button" class="lang-switch__btn" data-lang="kz">KZ</button>
+        </div>
+        <button type="button" class="btn btn--header" id="headerTestBtn" data-i18n="nav.cta">
+          Тестирование
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" data-i18n-aria="aria.openMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HERO BANNER -->
+    <section class="page-banner">
+      <div class="container">
+        <div class="page-banner__badge" data-i18n="test.badge">ИНТЕРАКТИВНЫЙ БЛОК</div>
+        <h1 class="page-banner__title" data-i18n="test.title">Практический тренажёр и тестирование</h1>
+        <p class="page-banner__lead" data-i18n="test.desc">
+          Интерактивный модуль для проверки экологической грамотности и навыков раздельного сбора отходов:
+        </p>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE TESTING & EXPERIMENTAL SORTER -->
+    <section class="section">
+      <div class="container">
+        <div class="testing-board">
+          <!-- Sorter Simulator -->
+          <div class="sorter-box">
+            <div class="sorter-box__header">
+              <h3 data-i18n="sorter.heading">Тренажёр фракционной сортировки</h3>
+              <p data-i18n="sorter.subheading">Нажмите на предмет, чтобы отправить его в правильный контейнер:</p>
+            </div>
+
+            <div class="sorter-items">
+              <button type="button" class="waste-item" data-target="paper">
+                <span class="waste-item__indicator"></span>
+                <span data-i18n="trainer.item1">Газета и картон</span>
+              </button>
+              <button type="button" class="waste-item" data-target="plastic">
+                <span class="waste-item__indicator"></span>
+                <span data-i18n="trainer.item2">Пластиковая бутылка</span>
+              </button>
+              <button type="button" class="waste-item" data-target="glass">
+                <span class="waste-item__indicator"></span>
+                <span data-i18n="trainer.item3">Стеклянная банка</span>
+              </button>
+              <button type="button" class="waste-item" data-target="organic">
+                <span class="waste-item__indicator"></span>
+                <span data-i18n="trainer.item4">Яблочный огрызок</span>
+              </button>
+            </div>
+
+            <div class="sorter-bins">
+              <div class="bin-card bin-card--paper" data-bin="paper">
+                <span class="bin-card__code">BIN-01</span>
+                <strong data-i18n="trainer.targetPaper">Синий (Бумага)</strong>
+                <span data-i18n="trainer.paperDesc">Целлюлозные волокна для переработки</span>
+              </div>
+              <div class="bin-card bin-card--plastic" data-bin="plastic">
+                <span class="bin-card__code">BIN-02</span>
+                <strong data-i18n="trainer.targetPlastic">Жёлтый (Пластик)</strong>
+                <span data-i18n="trainer.plasticDesc">ПЭТ, полиэтилен, полимеры</span>
+              </div>
+              <div class="bin-card bin-card--glass" data-bin="glass">
+                <span class="bin-card__code">BIN-03</span>
+                <strong data-i18n="trainer.targetGlass">Зелёный (Стекло)</strong>
+                <span data-i18n="trainer.glassDesc">Стеклянная тара без примесей</span>
+              </div>
+              <div class="bin-card bin-card--organic" data-bin="organic">
+                <span class="bin-card__code">BIN-04</span>
+                <strong data-i18n="trainer.targetOrganic">Коричневый (Органика)</strong>
+                <span data-i18n="trainer.organicDesc">Биоразлагаемые фракции</span>
+              </div>
+            </div>
+
+            <div class="sorter-result" id="sorterResult"></div>
+          </div>
+
+          <!-- Academic Test Trigger Card -->
+          <div class="test-launcher">
+            <span class="test-launcher__label" data-i18n="quiz.label">КОНТРОЛЬНОЕ ТЕСТИРОВАНИЕ</span>
+            <h3 class="test-launcher__title" data-i18n="quiz.title">Тест эколого-педагогической грамотности</h3>
+            <p class="test-launcher__text" data-i18n="quiz.desc">
+              Валидация теоретических знаний, правил рационального ресурсопотребления и стандартов экологической безопасности.
+            </p>
+            <button type="button" class="btn btn--primary" id="launchQuizBtn" data-i18n="quiz.btnRun">
+              Запустить тестирование
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHODOLOGICAL GUIDE SECTION -->
+    <section class="section section--light">
+      <div class="container">
+        <div class="section-badge" data-i18n="guide.badge">ДИДАКТИЧЕСКИЙ БЛОК</div>
+        <h2 class="section-title" data-i18n="guide.title">Методика применения интерактивных симуляторов</h2>
+        <p class="section-desc" data-i18n="guide.desc">
+          Рекомендации по интеграции тренажёра и тестовых комплексов в образовательный процесс:
+        </p>
+
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-card__header">
+              <span class="why-card__code">GUIDE-01</span>
+              <span class="why-card__letter" data-i18n="guide.1.short">ДО</span>
+            </div>
+            <h3 class="why-card__title" data-i18n="guide.1.title">Дошкольное образование</h3>
+            <p class="why-card__desc" data-i18n="guide.1.desc">
+              Использование симулятора сортировки в формате практической игры после совместного просмотра мультфильма «Эко-друзья». Развивает моторику, распознавание цветовых маркеров и осознанное бережное отношение к бытовым вещам.
+            </p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-card__header">
+              <span class="why-card__code">GUIDE-02</span>
+              <span class="why-card__letter" data-i18n="guide.2.short">ШО</span>
+            </div>
+            <h3 class="why-card__title" data-i18n="guide.2.title">Школьное образование</h3>
+            <p class="why-card__desc" data-i18n="guide.2.desc">
+              Применение на уроках естествознания, биологии и экологии. Закрепление понимания круговорота веществ, вторичной переработки и технологических циклов безотходного производства.
+            </p>
+          </div>
+
+          <div class="why-card">
+            <div class="why-card__header">
+              <span class="why-card__code">GUIDE-03</span>
+              <span class="why-card__letter" data-i18n="guide.3.short">ВУЗ</span>
+            </div>
+            <h3 class="why-card__title" data-i18n="guide.3.title">Педагогические вузы и колледжи</h3>
+            <p class="why-card__desc" data-i18n="guide.3.desc">
+              Обучение будущих педагогов методикам цифровой экодидактики в рамках авторского курса «Эко-педагог». Отработка проведения экологических тренингов и контрольного тестирования.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Universal Modal Dialog -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <span class="modal__spec-badge" id="modalCode" data-i18n="modal.specBadge">СПЕЦИФИКАЦИЯ РАЗДЕЛА</span>
+        <button type="button" class="modal__close" id="modalClose" aria-label="Закрыть" data-i18n-aria="aria.close">✕</button>
+      </div>
+      <div class="modal__body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand-col">
+        <a href="index.html" class="brand" aria-label="ECOEDU HUB">
+          <span class="brand__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z" fill="#0E2A1B" />
+              <path d="M12 22V12M12 12L3 7M12 12l9-5" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand__title">ECOEDU <strong>HUB</strong></span>
+        </a>
+        <p class="footer__lead" data-i18n="footer.official">
+          ECOEDU HUB — единая цифровая образовательная платформа экологических знаний, инноваций и инициатив для нового поколения.
+        </p>
+        <p class="footer__pillars" data-i18n="hero.pillarsInline">
+          Наука • Образование • Цифровые технологии • Экологические инициативы
+        </p>
+      </div>
+
+      <div class="footer__nav-col">
+        <div class="footer__title" data-i18n="footer.navTitle">Навигация</div>
+        <div class="footer__links">
+          <a href="index.html" class="footer__link" data-i18n="nav.home">Главная</a>
+          <a href="mission.html" class="footer__link" data-i18n="nav.mission">Миссия</a>
+          <a href="why.html" class="footer__link" data-i18n="nav.why">Почему ECOEDU HUB?</a>
+          <a href="modules.html" class="footer__link" data-i18n="nav.modules">Направления платформы</a>
+          <a href="flagship.html" class="footer__link" data-i18n="nav.flagship">Флагманские проекты</a>
+          <a href="interactive.html" class="footer__link" data-i18n="nav.interactive">Интерактив и тест</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <div class="footer__slogan" data-i18n="hero.sloganInline">Учимся. Исследуем. Создаём. Сохраняем природу!</div>
+        <div class="footer__copy" data-i18n="footer.copy">
+          © 2026 ECOEDU HUB. Цифровая образовательная платформа диссертационного исследования.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

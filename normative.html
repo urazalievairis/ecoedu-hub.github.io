@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1. Нормативные документы — ECOEDU HUB</title>
+  <meta name="description"
+    content="ECOEDU HUB — единая цифровая образовательная платформа экологических знаний, инноваций и инициатив для нового поколения." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-page-title="page.title.normative">
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand" aria-label="ECOEDU HUB">
+        <span class="brand__logo" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <rect x="2" y="2" width="32" height="32" rx="9" fill="#18541D" />
+            <path
+              d="M18 8.5C13 8.5 9.5 12.2 9.5 17.5C9.5 22.1 12.6 25.5 17 26.7C17 22.8 19.2 18.8 24.5 15.8C21.2 18.8 19.4 22.5 19.4 27C24.2 26.2 26.8 22.1 26.8 17.2C26.8 12.2 23.2 8.5 18 8.5Z"
+              fill="#E9F5EB" />
+            <path d="M12.8 20.2C15.5 16.8 19.8 14 25 13" stroke="#18541D" stroke-width="1.7" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__text">ECOEDU <strong>HUB</strong></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация" data-i18n-aria="aria.mainNav">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Главная</a>
+        <a href="index.html#about" class="nav__link" data-i18n="nav.about">О платформе</a>
+        <a href="education.html#eco-pedagog" class="nav__link" data-i18n="nav.pedagog">Эко-педагог</a>
+        <a href="didactic.html" class="nav__link" data-i18n="nav.cartoon">Мультфильм</a>
+        <a href="education.html#games" class="nav__link" data-i18n="nav.games">Игры</a>
+        <a href="education.html#materials" class="nav__link" data-i18n="nav.materials">Материалы</a>
+        <a href="events.html#actions" class="nav__link" data-i18n="nav.actions">Акции</a>
+        <a href="#contacts" class="nav__link" data-i18n="nav.contacts">Контакты</a>
+
+        <!-- Mobile-only mirror of the 5 main menu sections -->
+        <div class="nav__mobile-sections">
+          <div class="nav__mobile-label" data-i18n="subnav.label">Основные разделы</div>
+          <a href="normative.html" class="nav__link nav__link--section is-active"><span class="subnav__num">1</span><span data-i18n="menu.normative">Нормативные документы</span></a>
+          <a href="education.html" class="nav__link nav__link--section"><span class="subnav__num">2</span><span data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</span></a>
+          <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer" class="nav__link nav__link--section"><span class="subnav__num">3</span><span data-i18n="menu.survey">Анкетирование</span></a>
+          <a href="didactic.html" class="nav__link nav__link--section"><span class="subnav__num">4</span><span data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</span></a>
+          <a href="events.html" class="nav__link nav__link--section"><span class="subnav__num">5</span><span data-i18n="menu.events">Мероприятия и фотоматериалы</span></a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Выбор языка" data-i18n-aria="aria.langSwitch">
+          <button type="button" class="lang-switch__btn" data-lang="kz" aria-pressed="false">KZ</button>
+          <button type="button" class="lang-switch__btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+        </div>
+        <button type="button" class="icon-btn" id="searchOpenBtn" aria-label="Поиск по платформе" title="Поиск" data-i18n-aria="aria.search" data-i18n-title="aria.searchTitle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </button>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false" data-i18n-aria="aria.openMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- MAIN MENU BAR: 5 Official Platform Sections -->
+    <div class="header__subnav">
+      <div class="container">
+        <nav class="subnav" id="mainSectionsNav" aria-label="Основные разделы меню" data-i18n-aria="aria.subNav">
+          <a href="normative.html" class="subnav__link is-active">
+            <span class="subnav__num">1</span>
+            <span class="subnav__text" data-i18n="menu.normative">Нормативные документы</span>
+          </a>
+          <a href="education.html" class="subnav__link">
+            <span class="subnav__num">2</span>
+            <span class="subnav__text" data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</span>
+          </a>
+          <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer" class="subnav__link">
+            <span class="subnav__num">3</span>
+            <span class="subnav__text" data-i18n="menu.survey">Анкетирование</span>
+          </a>
+          <a href="didactic.html" class="subnav__link">
+            <span class="subnav__num">4</span>
+            <span class="subnav__text" data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</span>
+          </a>
+          <a href="events.html" class="subnav__link">
+            <span class="subnav__num">5</span>
+            <span class="subnav__text" data-i18n="menu.events">Мероприятия и фотоматериалы</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE HEADER -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Навигационная цепочка" data-i18n-aria="aria.breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Главная</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="menu.normative">Нормативные документы</span>
+        </nav>
+        <div class="page-hero__row">
+          <span class="page-hero__num">1</span>
+          <h1 class="page-hero__title" data-i18n="menu.normative">Нормативные документы</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2.1: 1. НОРМАТИВНЫЕ ДОКУМЕНТЫ -->
+    <section class="section section--soft" id="normative">
+      <div class="container">
+        <div class="section-card">
+          <div class="section-badge" data-i18n="normative.badge">1. Нормативные документы</div>
+          <h2 class="section-title" data-i18n="normative.title">Нормативно-правовая база экологического образования</h2>
+          <p class="section-subtitle" data-i18n="normative.subtitle">
+            Официальные документы, государственные стандарты, концепции и положения, регламентирующие экологическое образование и воспитание в Республике Казахстан.
+          </p>
+
+          <div class="normative__toolbar">
+            <div class="materials-tabs" role="tablist" aria-label="Категории нормативных документов" data-i18n-aria="normative.tabsAria">
+              <button type="button" class="tab-btn is-active" data-norm-filter="all" role="tab" aria-selected="true" data-i18n="normative.tabAll">Все документы (17)</button>
+              <button type="button" class="tab-btn" data-norm-filter="intl" role="tab" aria-selected="false" data-i18n="normative.tabIntl">Международные (ООН)</button>
+              <button type="button" class="tab-btn" data-norm-filter="kz" role="tab" aria-selected="false" data-i18n="normative.tabKz">Документы РК</button>
+              <button type="button" class="tab-btn" data-norm-filter="rf" role="tab" aria-selected="false" data-i18n="normative.tabRf">Зарубежный опыт (РФ)</button>
+            </div>
+
+            <div class="materials-search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+              </svg>
+              <input type="search" id="normativeSearchInput" placeholder="Поиск по документам..." aria-label="Поиск по нормативным документам" data-i18n-placeholder="normative.searchPlaceholder" data-i18n-aria="normative.searchAria" />
+            </div>
+          </div>
+
+          <div class="normative__grid" id="normativeGrid">
+            <!-- 01 -->
+            <article class="doc-card" data-norm-category="intl">
+              <div class="doc-card__icon" aria-hidden="true">01</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc1.tag">ООН • 1972 г.</span>
+                <h3 data-i18n="normative.doc1.title">Декларация Конференции ООН по проблемам окружающей человека среды (Стокгольм, 1972 г.)</h3>
+                <p data-i18n="normative.doc1.desc">Стокгольмская декларация, определившая международные основы охраны окружающей среды и экологического образования.</p>
+                <a href="https://www.calameo.com/read/008358588e704b09f7f15" data-href-kz="https://www.calameo.com/read/008358588e179fb2eef37" data-href-ru="https://www.calameo.com/read/008358588e704b09f7f15" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 02 -->
+            <article class="doc-card" data-norm-category="intl">
+              <div class="doc-card__icon" aria-hidden="true">02</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc2.tag">ООН • 1992 г.</span>
+                <h3 data-i18n="normative.doc2.title">Повестка дня на XXI век (Рио-де-Жанейро, 1992 г.)</h3>
+                <p data-i18n="normative.doc2.desc">Программа устойчивого развития, принятая Конференцией ООН по окружающей среде и развитию (3–14 июня 1992 года).</p>
+                <a href="https://www.calameo.com/read/0083585887f283a98d4cc" data-href-kz="https://www.calameo.com/read/00835858803a8ca94b340" data-href-ru="https://www.calameo.com/read/0083585887f283a98d4cc" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 03 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">03</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc3.tag">Концепция РК • 2002 г.</span>
+                <h3 data-i18n="normative.doc3.title">Концепция экологического образования Республики Казахстан (Совместный приказ МОН РК № 697 и МООС РК № 229-п)</h3>
+                <p data-i18n="normative.doc3.desc">Базовая концепция формирования целостной системы непрерывного экологического образования и воспитания в Республике Казахстан.</p>
+                <a href="https://www.calameo.com/read/008358588bf7dcb5293c2" data-href-kz="https://www.calameo.com/read/0083585889b834a20d148" data-href-ru="https://www.calameo.com/read/008358588bf7dcb5293c2" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 04 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">04</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc4.tag">Указ РК • № 216</span>
+                <h3 data-i18n="normative.doc4.title">О Концепции перехода Республики Казахстан к устойчивому развитию на 2007–2024 годы (Указ Президента РК от 14.11.2006 № 216)</h3>
+                <p data-i18n="normative.doc4.desc">Экологические, экономические и социальные основы перехода Республики Казахстан к устойчивому развитию на 2007–2024 годы.</p>
+                <a href="https://www.calameo.com/read/0083585886a6499633b8c" data-href-kz="https://www.calameo.com/read/008358588d5aed77171bf" data-href-ru="https://www.calameo.com/read/0083585886a6499633b8c" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 05 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">05</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc5.tag">Кодекс РК • 2007 г.</span>
+                <h3 data-i18n="normative.doc5.title">Экологический кодекс Республики Казахстан (Кодекс от 9 января 2007 года № 212)</h3>
+                <p data-i18n="normative.doc5.desc">Экологический кодекс РК от 09.01.2007 № 212 (утратил силу Кодексом РК от 02.01.2021 № 400-VI ЗРК).</p>
+                <a href="https://www.calameo.com/read/008358588fe97551e01e4" data-href-kz="https://www.calameo.com/read/0083585885f36c488e494" data-href-ru="https://www.calameo.com/read/008358588fe97551e01e4" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 06 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">06</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc6.tag">Кодекс РК • 2021 г.</span>
+                <h3 data-i18n="normative.doc6.title">Экологический кодекс Республики Казахстан (Кодекс от 2 января 2021 года № 400-VI ЗРК)</h3>
+                <p data-i18n="normative.doc6.desc">Действующие правовые основы охраны окружающей среды, экологического просвещения, образования и формирования экологической культуры.</p>
+                <a href="https://www.calameo.com/read/008358588df0d4e855dd0" data-href-kz="https://www.calameo.com/read/008358588757f81c719d0" data-href-ru="https://www.calameo.com/read/008358588df0d4e855dd0" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 07 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">07</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc7.tag">ГОСО РК • № 348</span>
+                <h3 data-i18n="normative.doc7.title">ГОСО дошкольного, начального, основного среднего, общего среднего и ТиПО образования (Приказ МП РК от 03.08.2022 № 348)</h3>
+                <p data-i18n="normative.doc7.desc">Государственные общеобязательные стандарты дошкольного воспитания и обучения, среднего и технического и профессионального образования.</p>
+                <a href="https://www.calameo.com/read/0083585887a94b6f49cc1" data-href-kz="https://www.calameo.com/read/00835858841131d53bbef" data-href-ru="https://www.calameo.com/read/0083585887a94b6f49cc1" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 08 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">08</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc8.tag">Правительство РК • № 910</span>
+                <h3 data-i18n="normative.doc8.title">Концепция развития экологической культуры «Таза Қазақстан» на 2024–2029 годы (Постановление Правительства РК от 31.10.2024 № 910)</h3>
+                <p data-i18n="normative.doc8.desc">Национальная концепция формирования высокой экологической культуры и развития экологического образования на всех уровнях.</p>
+                <a href="https://www.calameo.com/read/008358588888956991990" data-href-kz="https://www.calameo.com/read/0083585881a1563423940" data-href-ru="https://www.calameo.com/read/008358588888956991990" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 09 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">09</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc9.tag">Экологический саммит</span>
+                <h3 data-i18n="normative.doc9.title">Выступление Главы государства Касым-Жомарта Токаева на Региональном экологическом саммите «Общее видение устойчивого будущего»</h3>
+                <p data-i18n="normative.doc9.desc">Ключевые инициативы Президента РК по вопросам региональной экологической безопасности, устойчивого развития и охраны природы.</p>
+                <a href="https://www.calameo.com/read/008358588a72c78a59d44" data-href-kz="https://www.calameo.com/read/0083585888c653a74d57e" data-href-ru="https://www.calameo.com/read/008358588a72c78a59d44" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 10 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">10</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc10.tag">Приказ МП РК • № 194</span>
+                <h3 data-i18n="normative.doc10.title">Об утверждении единой программы воспитания «Адал азамат» в организациях образования (Приказ МП РК от 30.07.2024 № 194)</h3>
+                <p data-i18n="normative.doc10.desc">Нормативный акт об утверждении и внедрении единой ценностно-ориентированной программы воспитания «Адал азамат».</p>
+                <a href="https://www.calameo.com/read/0083585883a8eec70524c" data-href-kz="https://www.calameo.com/read/008358588d5c3f7f7c86c" data-href-ru="https://www.calameo.com/read/0083585883a8eec70524c" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 11 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">11</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc11.tag">Методическое руководство</span>
+                <h3 data-i18n="normative.doc11.title">Единая программа воспитания «Адал азамат»: механизмы эффективной реализации ценностно-ориентированной системы воспитания</h3>
+                <p data-i18n="normative.doc11.desc">Практические механизмы и методические рекомендации по реализации ценностно-ориентированной воспитательной системы «Адал азамат».</p>
+                <a href="https://www.calameo.com/read/00835858864144fe52a5b" data-href-kz="https://www.calameo.com/read/008358588a339f8dc8d86" data-href-ru="https://www.calameo.com/read/00835858864144fe52a5b" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 12 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">12</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc12.tag">Закон РК • № 1468-XII</span>
+                <h3 data-i18n="normative.doc12.title">Закон РК «О социальной защите граждан, пострадавших вследствие экологического бедствия в Приаралье» (от 30.06.1992 № 1468-XII)</h3>
+                <p data-i18n="normative.doc12.desc">Правовые гарантии социальной защиты граждан и классификация зон экологического бедствия в регионе Приаралья.</p>
+                <a href="https://www.calameo.com/read/008358588d31e33958dff" data-href-kz="https://www.calameo.com/read/008358588bb014ed2673b" data-href-ru="https://www.calameo.com/read/008358588d31e33958dff" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 13 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">13</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc13.tag">Профстандарт • № 31</span>
+                <h3 data-i18n="normative.doc13.title">Об утверждении профессиональных стандартов для педагогов организаций образования (Приказ МП РК от 24.02.2025 № 31)</h3>
+                <p data-i18n="normative.doc13.desc">Единые профессиональные стандарты, определяющие требования к компетенциям, содержанию и качеству педагогической деятельности.</p>
+                <a href="https://www.calameo.com/read/008358588f1d56f1b6a7d" data-href-kz="https://www.calameo.com/read/008358588d35fe096939e" data-href-ru="https://www.calameo.com/read/008358588f1d56f1b6a7d" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 14 -->
+            <article class="doc-card" data-norm-category="kz">
+              <div class="doc-card__icon" aria-hidden="true">14</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc14.tag">ГОСО РК • № 2</span>
+                <h3 data-i18n="normative.doc14.title">ГОСО высшего и послевузовского образования (Приказ МНВО РК от 20.07.2022 № 2)</h3>
+                <p data-i18n="normative.doc14.desc">Государственные общеобязательные требования к содержанию и результатам обучения программ высшего и послевузовского образования.</p>
+                <a href="https://www.calameo.com/read/008358588b299a648b9f3" data-href-kz="https://www.calameo.com/read/008358588310e44048157" data-href-ru="https://www.calameo.com/read/008358588b299a648b9f3" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 15 -->
+            <article class="doc-card" data-norm-category="rf">
+              <div class="doc-card__icon" aria-hidden="true">15</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc15.tag">ФГОС РФ • № 121</span>
+                <h3 data-i18n="normative.doc15.title">ФГОС ВО — бакалавриат по направлению подготовки 44.03.01 «Педагогическое образование» (Приказ Минобрнауки РФ от 22.02.2018 № 121)</h3>
+                <p data-i18n="normative.doc15.desc">Федеральный государственный образовательный стандарт высшего образования по направлению 44.03.01 Педагогическое образование.</p>
+                <a href="https://www.calameo.com/read/008358588d96749f989e8" data-href-kz="https://www.calameo.com/read/0083585884bde92f84e79" data-href-ru="https://www.calameo.com/read/008358588d96749f989e8" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 16 -->
+            <article class="doc-card" data-norm-category="rf">
+              <div class="doc-card__icon" aria-hidden="true">16</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc16.tag">ФГОС РФ • № 122</span>
+                <h3 data-i18n="normative.doc16.title">ФГОС ВО — бакалавриат по направлению подготовки 44.03.02 «Психолого-педагогическое образование» (Приказ Минобрнауки РФ от 22.02.2018 № 122)</h3>
+                <p data-i18n="normative.doc16.desc">Федеральный государственный образовательный стандарт высшего образования по направлению 44.03.02 Психолого-педагогическое образование.</p>
+                <a href="https://www.calameo.com/read/008358588755ade675051" data-href-kz="https://www.calameo.com/read/008358588124a60d8c835" data-href-ru="https://www.calameo.com/read/008358588755ade675051" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+
+            <!-- 17 -->
+            <article class="doc-card" data-norm-category="rf">
+              <div class="doc-card__icon" aria-hidden="true">17</div>
+              <div class="doc-card__body">
+                <span class="doc-card__tag" data-i18n="normative.doc17.tag">Стратегия РФ • № 996-р</span>
+                <h3 data-i18n="normative.doc17.title">Об утверждении Стратегии развития воспитания в Российской Федерации на период до 2025 года (Распоряжение Правительства РФ от 29.05.2015 № 996-р)</h3>
+                <p data-i18n="normative.doc17.desc">Стратегический документ, определяющий приоритетные направления развития воспитания и экологической культуры в системе образования.</p>
+                <a href="https://www.calameo.com/read/0083585888914ea847441" data-href-kz="https://www.calameo.com/read/0083585886bb0d055cfbf" data-href-ru="https://www.calameo.com/read/0083585888914ea847441" target="_blank" rel="noopener noreferrer" class="btn btn--outline-sm doc-card__action" data-i18n="btn.openDoc">Открыть документ ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER / КОНТАКТЫ -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="brand">
+          <span class="brand__logo" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none">
+              <rect x="2" y="2" width="32" height="32" rx="9" fill="#18541D" />
+              <path
+                d="M18 8.5C13 8.5 9.5 12.2 9.5 17.5C9.5 22.1 12.6 25.5 17 26.7C17 22.8 19.2 18.8 24.5 15.8C21.2 18.8 19.4 22.5 19.4 27C24.2 26.2 26.8 22.1 26.8 17.2C26.8 12.2 23.2 8.5 18 8.5Z"
+                fill="#E9F5EB" />
+              <path d="M12.8 20.2C15.5 16.8 19.8 14 25 13" stroke="#18541D" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand__text">ECOEDU <strong>HUB</strong></span>
+        </a>
+        <p class="footer__tagline" data-i18n="footer.tagline">
+          Интерактивная цифровая платформа экологического образования. Учимся. Исследуем. Создаём. Сохраняем природу!
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="subnav.label">Основные разделы</h4>
+        <a href="normative.html" data-i18n="menu.normative">Нормативные документы</a>
+        <a href="education.html" data-i18n="menu.eduActivity">Образовательная и воспитательная деятельность</a>
+        <a href="https://www.calameo.com/read/0083585884006ecae038a" target="_blank" rel="noopener noreferrer" data-i18n="menu.survey">Анкетирование</a>
+        <a href="didactic.html" data-i18n="menu.didactic">Анимационно-дидактическое пособие «Эко-друзья – Защитники природы»</a>
+        <a href="events.html" data-i18n="menu.events">Мероприятия и фотоматериалы</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.features">Возможности</h4>
+        <a href="index.html#about" data-i18n="nav.about">О платформе</a>
+        <a href="education.html#eco-pedagog" data-i18n="nav.pedagog">Эко-педагог</a>
+        <a href="education.html#games" data-i18n="nav.games">Игры</a>
+        <a href="education.html#materials" data-i18n="nav.materials">Материалы</a>
+        <a href="events.html#actions" data-i18n="nav.actions">Акции</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.contacts">Контакты</h4>
+        <p data-i18n="footer.country">Республика Казахстан</p>
+        <p>Email: <a href="mailto:info@ecoeduhub.kz">info@ecoeduhub.kz</a></p>
+        <p><span data-i18n="footer.telLabel">Тел.:</span> <a href="tel:+77001234567">+7 (700) 123-45-67</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p data-i18n="footer.copyright">© 2026 ECOEDU HUB. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALS -->
+  <!-- Search Modal -->
+  <div class="modal" id="searchModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть" data-i18n-aria="aria.close">✕</button>
+      <h3 data-i18n="modal.search.title">Поиск по платформе</h3>
+      <input type="search" id="searchInput" class="form-input"
+        placeholder="Например: Эко-педагог, игры, мультфильм, материалы..."
+        data-i18n-placeholder="modal.search.placeholder" />
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
